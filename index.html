@@ -18,13 +18,14 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip" href="#work">Skip to work</a>
+  <a class="skip" href="#highlights">Skip to highlights</a>
 
   <header class="site-header" id="top">
     <a class="brand" href="#top">Maud Preseun</a>
     <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#films" data-show="video">Films</a>
+      <a href="#highlights" class="nav-highlights">Highlights</a>
+      <a href="work.html">Portfolio</a>
+      <a href="work.html#films">Films</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -39,8 +40,8 @@
         <p class="eyebrow">Aerial photography &amp; film</p>
         <h1>The world,<br><em>from above.</em></h1>
         <div class="hero-actions">
-          <a class="button" href="#work">View work</a>
-          <a class="button ghost" href="#films" data-show="video">Watch films</a>
+          <a class="button" href="#highlights">View highlights</a>
+          <a class="button ghost" href="work.html">Full portfolio</a>
         </div>
       </div>
       <p class="hero-caption">Esperance, Western Australia</p>
@@ -55,24 +56,20 @@
       </dl>
     </section>
 
-    <section class="work" id="work">
-      <span id="films" class="anchor"></span>
+    <section class="work" id="highlights">
       <div class="section-head">
         <div>
-          <p class="eyebrow">Portfolio</p>
-          <h2>Recent work</h2>
+          <p class="eyebrow">Highlights</p>
+          <h2>Selected work</h2>
         </div>
-        <div class="filters">
-          <div class="chips" role="group" aria-label="Show" id="type-filter">
-            <button type="button" data-type="all" aria-pressed="true">All</button>
-            <button type="button" data-type="photo" aria-pressed="false">Photos</button>
-            <button type="button" data-type="video" aria-pressed="false">Films</button>
-          </div>
-          <div class="chips" role="group" aria-label="Place" id="place-filter"></div>
-        </div>
+        <a class="more-link" href="work.html">Full portfolio <span aria-hidden="true">→</span></a>
       </div>
-      <ul class="grid" id="grid" aria-live="polite"></ul>
-      <noscript><p class="noscript">Turn on JavaScript to see the gallery.</p></noscript>
+      <ul class="grid featured" id="grid" data-mode="highlights"></ul>
+      <noscript><p class="noscript">Turn on JavaScript to see the highlights.</p></noscript>
+      <div class="more">
+        <a class="button" href="work.html">View the full portfolio</a>
+        <p><span id="total-count">81</span> photographs and films from 12 countries</p>
+      </div>
     </section>
 
     <section class="about" id="about">
@@ -97,7 +94,7 @@
       <p class="eyebrow">Let's fly</p>
       <h2>Working on something?</h2>
       <!-- Your email address: change it in both places on the next line. -->
-      <a class="contact-mail" href="mailto:hello@maudpreseun.com">hello@maudpreseun.com</a>
+      <a class="contact-mail" href="mailto:maudpreseun@gmail.com">maudpreseun@gmail.com</a>
       <p class="contact-note">Commissions, licensing and collaborations welcome.</p>
     </section>
   </main>

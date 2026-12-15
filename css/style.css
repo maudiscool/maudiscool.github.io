@@ -63,7 +63,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
 .site-header nav a:hover { color: var(--gold); }
 @media (max-width: 560px) {
   .brand { font-size: 1rem; letter-spacing: .2em; }
-  .site-header nav a[href="#about"] { display: none; }
+  .site-header nav a[href$="#about"], .site-header nav .nav-highlights { display: none; }
 }
 
 /* Hero */
@@ -285,3 +285,22 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
   .chips::-webkit-scrollbar { display: none; }
   .chips button { flex: none; }
 }
+
+/* Highlights on the home page: fewer, bigger pieces */
+.grid.featured { --row: 340px; gap: 14px; }
+.grid.featured::after { display: none; } /* let the last row fill the width */
+@media (max-width: 900px) { .grid.featured { --row: 230px; } }
+@media (max-width: 560px) { .grid.featured { --row: 180px; gap: 8px; } }
+.more-link {
+  font-size: .68rem; font-weight: 500; letter-spacing: .25em; text-transform: uppercase;
+  text-decoration: none; color: var(--muted); transition: color .2s;
+}
+.more-link:hover { color: var(--gold); }
+.more { margin-top: clamp(2.5rem, 6vw, 4rem); text-align: center; }
+.more p { margin: 1.1rem 0 0; font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+
+/* Portfolio page */
+.site-header nav a[aria-current="page"] { color: var(--gold); }
+.work.page-top { padding-top: clamp(7rem, 14vw, 10rem); }
+.contact.compact { padding-block: clamp(4rem, 9vw, 6rem); }
+.contact.compact h2 { margin-bottom: 2rem; }

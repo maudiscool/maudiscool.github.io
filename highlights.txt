@@ -1,0 +1,17 @@
+# The highlights on the home page, in this order. One per line.
+# Use the id of a photo or film: its title in lowercase with dashes
+# (e.g. "Lucky Bay" -> lucky-bay). All ids are listed in js/works.js.
+# After editing, run:  python3 tools/build.py
+
+wild-horses
+lucky-bay
+konorchek-canyons
+crater-ridge
+alpenglow
+salt-lake
+into-the-mist
+falling-water
+green-terraces
+glacier-lake
+shoreline
+lake-pukaki

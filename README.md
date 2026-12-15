@@ -3,12 +3,14 @@
 My drone portfolio website. It's plain HTML, CSS and JavaScript with no build step and no frameworks, so it runs on any web host, including GitHub Pages.
 
 ```
-index.html        the page: hero, gallery, about, contact
+index.html        home page: hero, highlights, about, contact
+work.html         full portfolio with filters
 css/style.css     all styling
 js/main.js        gallery, filters and full-screen viewer
 js/works.js       list of photos and films (generated, don't edit by hand)
 media/            web-ready photos (full resolution) and 4K film clips
 media.txt         THE list to edit: what's on the site, titles, places, order
+highlights.txt    which pieces appear as highlights on the home page
 tools/            scripts that make media/ from the original drone files
 ```
 
@@ -39,6 +41,8 @@ tools/            scripts that make media/ from the original drone files
 
    Films use the middle 8 seconds unless you put a start time (in seconds) in the 7th field. To re-cut a clip, delete its three files in `media/films/` and run the build again.
 4. Commit and push (Source Control → Commit → Sync). The live site updates within a minute or two.
+
+To change the highlights on the home page, edit `highlights.txt` (one id per line, e.g. `lucky-bay`) and run the build again.
 
 To change the text, the email address or the about section, edit `index.html`. To change the hero film, set `HERO_SOURCE` in `tools/build.py`, delete `media/hero*`, and rebuild.
 

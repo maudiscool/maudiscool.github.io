@@ -4,6 +4,8 @@
   const works = window.WORKS || [];
   const $ = (sel) => document.querySelector(sel);
   const grid = $("#grid");
+  // The home page shows only the picks from highlights.txt; work.html shows everything with filters.
+  const highlightsOnly = grid && grid.dataset.mode === "highlights";
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const saveData = !!(navigator.connection && navigator.connection.saveData);
   const bigScreen = () => Math.max(screen.width, screen.height) * (devicePixelRatio || 1) >= 1900;
@@ -12,7 +14,8 @@
 
   /* ---------- Header, hero, facts ---------- */
   const header = $(".site-header");
-  const onScroll = () => header.classList.toggle("scrolled", scrollY > 40);
+  const hasHero = !!$(".hero");
+  const onScroll = () => header.classList.toggle("scrolled", !hasHero || scrollY > 40);
   addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
@@ -28,8 +31,8 @@
 
   // Count the number of countries up from 0 when the numbers come into view
   const countries = $("#fact-countries");
-  const target = Number(countries.dataset.count);
-  if (!reduceMotion) {
+  if (countries && !reduceMotion) {
+    const target = Number(countries.dataset.count);
     countries.textContent = "0";
     const counter = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
@@ -45,49 +48,50 @@
     counter.observe(countries);
   }
 
-  $("#fact-photos").textContent = works.filter((w) => w.type === "photo").length;
-  $("#fact-films").textContent = works.filter((w) => w.type === "video").length;
-  $("#year").textContent = new Date().getFullYear();
+  const setText = (sel, text) => { const el = $(sel); if (el) el.textContent = text; };
+  setText("#fact-photos", works.filter((w) => w.type === "photo").length);
+  setText("#fact-films", works.filter((w) => w.type === "video").length);
+  setText("#total-count", works.length);
+  setText("#year", new Date().getFullYear());
 
-  /* ---------- Filters ---------- */
+  /* ---------- Filters (portfolio page only) ---------- */
   const places = [...new Set(works.map((w) => w.gallery))];
   const placeFilter = $("#place-filter");
-  const chip = (label, value, count) => {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.dataset.place = value;
-    b.setAttribute("aria-pressed", String(value === state.place));
-    b.innerHTML = `${label}<span class="n">${count}</span>`;
-    return b;
-  };
-  placeFilter.append(chip("Everywhere", "all", works.length));
-  places.forEach((p) => placeFilter.append(chip(p, p, works.filter((w) => w.gallery === p).length)));
-
-  const press = (group, attr, value) =>
-    group.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset[attr] === value)));
-
-  placeFilter.addEventListener("click", (e) => {
-    const b = e.target.closest("button");
-    if (!b) return;
-    state.place = b.dataset.place;
-    press(placeFilter, "place", state.place);
-    render();
-  });
-
   const typeFilter = $("#type-filter");
+  const press = (group, attr, value) =>
+    group && group.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset[attr] === value)));
   const setType = (type) => {
     state.type = type;
     press(typeFilter, "type", type);
     render();
   };
-  typeFilter.addEventListener("click", (e) => {
-    const b = e.target.closest("button");
-    if (b) setType(b.dataset.type);
-  });
-  document.querySelectorAll("[data-show]").forEach((a) =>
-    a.addEventListener("click", () => setType(a.dataset.show)));
-  document.querySelectorAll('a[href="#work"]').forEach((a) =>
-    a.addEventListener("click", () => { if (state.type === "video") setType("all"); }));
+  if (placeFilter && typeFilter) {
+    const chip = (label, value, count) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.dataset.place = value;
+      b.setAttribute("aria-pressed", String(value === state.place));
+      b.innerHTML = `${label}<span class="n">${count}</span>`;
+      return b;
+    };
+    placeFilter.append(chip("Everywhere", "all", works.length));
+    places.forEach((p) => placeFilter.append(chip(p, p, works.filter((w) => w.gallery === p).length)));
+
+    placeFilter.addEventListener("click", (e) => {
+      const b = e.target.closest("button");
+      if (!b) return;
+      state.place = b.dataset.place;
+      press(placeFilter, "place", state.place);
+      render();
+    });
+
+    typeFilter.addEventListener("click", (e) => {
+      const b = e.target.closest("button");
+      if (b) setType(b.dataset.type);
+    });
+    // "Films" links open this page with only films showing
+    addEventListener("hashchange", () => { if (location.hash === "#films") setType("video"); });
+  }
 
   /* ---------- Grid ---------- */
   const previews = new IntersectionObserver((entries) => {
@@ -149,12 +153,18 @@
 
   function render() {
     previews.disconnect();
-    state.shown = works.filter((w) =>
-      (state.type === "all" || w.type === state.type) && (state.place === "all" || w.gallery === state.place));
+    if (highlightsOnly) {
+      const byId = new Map(works.map((w) => [w.id, w]));
+      state.shown = (window.HIGHLIGHTS || []).map((id) => byId.get(id)).filter(Boolean);
+    } else {
+      state.shown = works.filter((w) =>
+        (state.type === "all" || w.type === state.type) && (state.place === "all" || w.gallery === state.place));
+    }
     grid.replaceChildren(...state.shown.map(tile));
   }
 
-  if (location.hash === "#films") state.type = "video", press(typeFilter, "type", "video");
+  if (!grid) return;
+  if (location.hash === "#films" && typeFilter) state.type = "video", press(typeFilter, "type", "video");
   render();
 
   /* ---------- Viewer ---------- */
