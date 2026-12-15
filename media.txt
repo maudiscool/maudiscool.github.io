@@ -1,0 +1,101 @@
+# Every photo and film on the site. One line each, fields separated by |
+# type | original file (in the Drone beelden folder) | gallery | title | place | year | clip start in seconds (films; empty = middle) | description for screen readers
+# Order here = order on the site. Lines starting with # are ignored.
+# After editing, run:  tools/build.sh   (rebuilds media/ and js/works.js)
+
+# ---------- Kyrgyzstan ----------
+video|dji_fly_20260728_184506_0198_1785242867015_video.mp4|Kyrgyzstan|Wild Horses|Song-Köl region, Kyrgyzstan|2026||Horses grazing beside a winding stream in a green highland valley
+photo|dji_fly_20260727_172320_0130_1785161506061_photo.jpg|Kyrgyzstan|Konorchek Canyons|Konorchek, Kyrgyzstan|2026||Red eroded canyon ridges beneath distant mountains
+photo|dji_fly_20260728_184136_0186_1785242918821_photo.jpg|Kyrgyzstan|Yurt Camp|Song-Köl region, Kyrgyzstan|2026||White yurts on a green slope below rolling mountains
+video|dji_fly_20260729_151200_0287_1785316538405_video.mp4|Kyrgyzstan|Nomad Camp|Song-Köl region, Kyrgyzstan|2026||Horses roaming a wide pasture with a yurt camp in the distance
+photo|dji_fly_20260731_194936_0340_1785505970648_photo.jpg|Kyrgyzstan|Alpenglow|Naryn region, Kyrgyzstan|2026||Jagged peaks glowing pink and orange in the last evening light
+photo|dji_fly_20260805_120008_0582_1786022594262_photo.jpg|Kyrgyzstan|Glacier Lake|Terskey Ala-Too, near Karakol, Kyrgyzstan|2026||A milky turquoise lake below dark rock walls and glaciers
+video|dji_fly_20260802_144258_0446_1785684345253_video.mp4|Kyrgyzstan|Open Road|Naryn region, Kyrgyzstan|2026||A car driving a gravel road across a broad highland plain
+photo|dji_fly_20260727_194158_0150_1785161479097_photo.jpg|Kyrgyzstan|Evening Descent|Orto-Tokoy, Kyrgyzstan|2026||A road winding down a hillside towards a reservoir under an evening sky
+photo|dji_fly_20260801_122216_0378_1785582276238_photo.jpg|Kyrgyzstan|Hidden Lake|Naryn region, Kyrgyzstan|2026||A turquoise lake winding between steep grey cliffs
+video|dji_fly_20260803_131326_0556_1785757557559_video.mp4|Kyrgyzstan|Red Canyon|Issyk-Kul south shore, Kyrgyzstan|2026||Flying over red sandstone ridges cut by a dry riverbed
+photo|dji_fly_20260803_131310_0555_1785757557585_photo.jpg|Kyrgyzstan|Canyon River|Issyk-Kul south shore, Kyrgyzstan|2026||A green river valley snaking through red canyon walls
+photo|dji_fly_20260803_132848_0529_1785742260970_photo.jpg|Kyrgyzstan|Badlands|Issyk-Kul south shore, Kyrgyzstan|2026||Endless folded ridges of dry eroded badlands
+video|dji_fly_20260803_131420_0484_1785742292790_video.mov|Kyrgyzstan|Ridgeline|Issyk-Kul south shore, Kyrgyzstan|2026||A footpath tracing the crest of eroded badland ridges
+photo|dji_fly_20260728_183930_0177_1785242930245_photo.jpg|Kyrgyzstan|Highland Valley|Song-Köl region, Kyrgyzstan|2026||A wide green valley with a meandering stream and a small yurt camp
+photo|dji_fly_20260728_184356_0192_1785242908796_photo.jpg|Kyrgyzstan|Camp at Sunset|Song-Köl region, Kyrgyzstan|2026||Yurts catching the low sun on a mountain pasture
+video|dji_fly_20260802_150554_0455_1785684311230_video.mov|Kyrgyzstan|Into the Steppe|Naryn region, Kyrgyzstan|2026||A lone car crossing an open steppe towards distant mountains
+photo|dji_fly_20260729_104038_0238_1785316561122_photo.jpg|Kyrgyzstan|Mountain Tracks|Song-Köl region, Kyrgyzstan|2026||Dirt tracks winding over layered green and red hills
+photo|dji_fly_20260729_190548_0318_1785330480231_photo.jpg|Kyrgyzstan|Riverside Evening|Song-Köl region, Kyrgyzstan|2026||Travellers waving from a gravel riverbank in soft evening light
+photo|dji_fly_20260801_152056_0419_1785590860637_photo.jpg|Kyrgyzstan|Green Ridges|At-Bashy, Kyrgyzstan|2026||Forested green ridges below a row of rocky peaks
+photo|dji_fly_20260802_135956_0435_1785684385559_photo.jpg|Kyrgyzstan|Valley Road|Naryn region, Kyrgyzstan|2026||A gravel road following a braided river into a mountain valley
+video|dji_fly_20260808_082442_0675_1786186794830_video.mov|Kyrgyzstan|Canyon Road|Eastern Kyrgyzstan|2026||A car driving along a valley floor beneath layered cliffs
+photo|dji_fly_20260806_052538_0623_1786022572462_photo.jpg|Kyrgyzstan|Lake Below the Ice|Terskey Ala-Too, near Karakol, Kyrgyzstan|2026||A green glacial lake cradled by rocky ridges and snowfields
+photo|dji_fly_20260806_052756_0633_1786022567339_photo.jpg|Kyrgyzstan|Glacier Lake, Vertical|Terskey Ala-Too, near Karakol, Kyrgyzstan|2026||A vertical view down to a glacial lake beneath cloud-capped peaks
+video|dji_fly_20260808_082648_0676_1786186784504_video.mov|Kyrgyzstan|Valley Floor|Eastern Kyrgyzstan|2026||Vertical shot of a car on a track beneath steep cliffs
+photo|dji_fly_20260808_081722_0665_1786186807231_photo.jpg|Kyrgyzstan|River Valley|Eastern Kyrgyzstan|2026||A pale river looping through a long valley between bare mountains
+video|dji_fly_20260808_091552_0679_1786186775962_quickshot.mp4|Kyrgyzstan|Concrete Ruins|Eastern Kyrgyzstan|2026||Two people in the window of an abandoned concrete building, the drone pulling away towards the mountains
+
+# ---------- Western Australia ----------
+photo|dji_fly_20261030_111726_0801_1793330740023_photo.jpg|Western Australia|Lucky Bay|Lucky Bay, Cape Le Grand, WA|2026||Turquoise water curving along the bright white sand of Lucky Bay
+video|DJI_0462.MP4|Western Australia|Turquoise Surf|Esperance, WA|2024||Waves rolling over bright turquoise shallows onto white sand
+photo|DJI_0200.JPG|Western Australia|Outback Track|Pilbara, WA|2024||A white vehicle on a dirt road through red outback hills
+photo|DJI_0387.JPG|Western Australia|Twilight Beach|Esperance, WA|2024||A granite boulder island in turquoise water off a white beach
+photo|dji_fly_20261102_141020_0845_1793607685364_photo.jpg|Western Australia|Salt Lake|Lake Ballard, WA|2026||White salt crust and red dunes patterning a dry lake bed
+video|dji_fly_20261029_153728_0776_1793264832189_video.mov|Western Australia|Shoreline|Esperance region, WA|2026||Looking straight down where turquoise surf meets white sand
+photo|DJI_0229.JPG|Western Australia|Mount Augustus|Mount Augustus, WA|2024||The long red ridge of Mount Augustus rising from a red plain at dusk
+photo|DJI_0055.JPG|Western Australia|Red Cliffs|Broome, WA|2024||Red cliffs and mangroves scattered through turquoise water
+video|DJI_0194.mov|Western Australia|Red Country|Pilbara, WA|2024||Gliding over red, white and orange outback hills
+photo|DJI_0035.JPG|Western Australia|Ningaloo Coast|Ningaloo Coast, WA|2024||A pale beach and dunes beside a clear turquoise sea
+photo|dji_fly_20261031_135538_0836_1793426200404_photo.jpg|Western Australia|Cape Le Grand|Cape Le Grand, WA|2026||A long white beach edged by green coastal heath
+photo|DJI_0205.JPG|Western Australia|Pilbara Hills|Pilbara, WA|2024||Red rolling hills under a blue sky with scattered clouds
+video|DJI_0204.mov|Western Australia|Across the Pilbara|Pilbara, WA|2024||Flying low over red hills crossed by a dry creek bed
+photo|dji_fly_20261102_141310_0860_1793607676881_photo.jpg|Western Australia|Snake Hill|Lake Ballard, WA|2026||A small dark island hill standing in a pink salt lake
+photo|dji_fly_20261102_141528_0866_1793607676243_photo.jpg|Western Australia|Salt Flat, Vertical|Lake Ballard, WA|2026||A vertical view across a vast pink-and-white salt flat
+video|dji_fly_20261030_111518_0797_1793330751913_video.mov|Western Australia|Lucky Bay, Vertical|Lucky Bay, Cape Le Grand, WA|2026||Vertical shot over white dunes and turquoise water at Lucky Bay
+photo|dji_fly_20261102_141056_0851_1793607683184_photo.jpg|Western Australia|Salt Patterns|Lake Ballard, WA|2026||Streaks of white salt over red earth on a dry lake
+
+# ---------- Azores ----------
+photo|dji_fly_20230713_155242_166_1689263570223_photo_optimized.jpg|Azores|Into the Mist|Azores, Portugal|2023||A straight corridor through tall evergreen forest disappearing into mist
+video|azoren goed mss.mp4|Azores|Crater Ridge|Faial, Azores, Portugal|2024|0|A car driving the green ridge road along the rim of a volcanic crater
+photo|dji_fly_20230717_125212_234_1689598382111_photo_optimized.jpg|Azores|Tea Plantation|Azores, Portugal|2023||Curving rows of tea bushes forming patterns across a green hill
+photo|DJI_0831.JPG|Azores|Waterfall Wall|Flores, Azores, Portugal|2024||Dozens of waterfalls pouring down a green cliff wall
+photo|dji_fly_20230717_141634_241_1689603402622_photo_optimized.jpg|Azores|Atlantic Waves|Azores, Portugal|2023||Foaming Atlantic surf over black volcanic sand and rock
+video|dji_fly_20230717_141658_243_1689603805531_video.mp4|Azores|Black Sand|Azores, Portugal|2023||Waves washing over a black volcanic beach seen from directly above
+photo|DJI_0758.JPG|Azores|Ridge Road|Faial, Azores, Portugal|2024||A narrow road running along a grassy volcanic ridge
+photo|DJI_0737.JPG|Azores|Above the Clouds|Faial, Azores, Portugal|2024||Clouds rolling over the green rim of a volcanic crater
+video|DJI_0720.mov|Azores|The Caldera|Faial, Azores, Portugal|2024||Flying along the rim of the Faial caldera with the ocean beyond
+photo|dji_fly_20230716_141444_203_1689516892546_photo_optimized.jpg|Azores|Edge of the Atlantic|Azores, Portugal|2023||Deep blue ocean meeting a green forested shore
+photo|dji_fly_20230713_155334_168_1689263623004_photo_optimized.jpg|Azores|Forest Path|Azores, Portugal|2023||A lone walker on a red path between tall misty conifers
+video|azoren tweede.mp4|Azores|Falling Water|Flores, Azores, Portugal|2024|0|Waterfalls streaming down a lush green cliff face
+photo|DJI_0814.JPG|Azores|Cliffs of Flores|Flores, Azores, Portugal|2024||Waterfalls threading down deep green cliffs and gorges
+photo|dji_fly_20230717_124904_229_1689598193412_photo_optimized.jpg|Azores|Tea Hills|Azores, Portugal|2023||Rolling tea fields bordered by woodland
+photo|dji_fly_20230717_142036_258_1689603675805_photo_optimized.jpg|Azores|Turquoise Surf|Azores, Portugal|2023||Turquoise waves breaking into white foam
+photo|DJI_0649.JPG|Azores|Terceira Highlands|Terceira, Azores, Portugal|2024||Green highland pasture and forest under a cloudy sky
+video|DJI_0713.mov|Azores|Cloud Line|Faial, Azores, Portugal|2024||Clouds drifting across the green crater rim
+photo|dji_fly_20230713_155112_163_1689263482256_photo_optimized.jpg|Azores|Red Road|Azores, Portugal|2023||Looking down on a red dirt road between dense trees in the fog
+photo|dji_fly_20230717_125032_232_1689598281210_photo_optimized.jpg|Azores|Tea and Forest|Azores, Portugal|2023||Tea rows wrapping around a patch of wild forest
+photo|DJI_0739.JPG|Azores|Crater Rim, Vertical|Faial, Azores, Portugal|2024||A vertical view of clouds spilling over a green crater rim
+photo|dji_fly_20230713_155816_173_1689263906507_photo_optimized.jpg|Azores|Misty Canopy|Azores, Portugal|2023||Treetops fading into thick mist
+photo|DJI_0653.JPG|Azores|Terceira, Vertical|Terceira, Azores, Portugal|2024||A vertical view over green fields and forest on Terceira
+
+# ---------- Vietnam ----------
+photo|DJI_0669.JPG|Vietnam|Green Terraces|Hà Giang, Vietnam|2025||Layered green rice terraces winding across a hillside
+photo|DJI_0611.JPG|Vietnam|Rice Fields|Cao Bằng, Vietnam|2025||A patchwork of green rice fields beside a pale green river
+photo|DJI_0588.JPG|Vietnam|Karst Peaks|Cao Bằng, Vietnam|2025||Rows of steep green karst hills fading into haze
+photo|DJI_0666.JPG|Vietnam|Terraced Valley|Hà Giang, Vietnam|2025||Terraced fields stepping down into a green valley
+photo|DJI_0579.JPG|Vietnam|Mountain Road|Cao Bằng, Vietnam|2025||A road snaking between grassy karst peaks
+photo|DJI_0615.JPG|Vietnam|Karst Valley, Vertical|Cao Bằng, Vietnam|2025||A vertical view of a river valley among sharp limestone peaks
+
+# ---------- East Coast Australia ----------
+photo|DJI_0870.JPG|East Coast Australia|The Maheno Wreck|K'gari, QLD|2025||A rusted shipwreck on a wide beach with surf rolling in
+photo|DJI_0013.JPG|East Coast Australia|River Mouth|Noosa, QLD|2025||Sandbanks and turquoise channels where a river meets the sea
+video|DJI_0948.MP4|East Coast Australia|Seventy-Five Mile Beach|K'gari, QLD|2025||Gentle waves running up a long sandy beach
+photo|DJI_0814 (1).JPG|East Coast Australia|Kangaroos|Coffs Coast, NSW|2025||A group of kangaroos resting on a grassy headland, seen from above
+photo|DJI_0826.JPG|East Coast Australia|Surf Line|Coffs Coast, NSW|2025||Waves breaking onto a golden beach from directly above
+photo|DJI_0923.JPG|East Coast Australia|Beach Colours|K'gari, QLD|2025||Red-tinted sand and parked cars on a broad surf beach
+
+# ---------- New Zealand ----------
+photo|dji_fly_20240211_153230_430_1707618786790_photo_optimized.jpg|New Zealand|Lake Pukaki|Lake Pukaki, New Zealand|2024||A road curving along the turquoise shore of Lake Pukaki towards snowy peaks
+photo|dji_fly_20240213_144100_464_1707788471495_photo_optimized.JPG|New Zealand|Lake Tekapo|Lake Tekapo, New Zealand|2024||A van on a lakeside road beside the bright blue water of Lake Tekapo
+
+# ---------- Cook Islands ----------
+photo|dji_fly_20240227_174744_516_1709092076548_photo_optimized.JPG|Cook Islands|Rarotonga|Rarotonga, Cook Islands|2024||Surf breaking on the reef in front of Rarotonga's green mountains
+
+# ---------- Cambodia ----------
+photo|dji_fly_20240102_093406_403_1704164180366_photo_optimized.JPG|Cambodia|The Jetty|Koh Rong Sanloem, Cambodia|2024||A long jetty stretching across clear green water from a forested island

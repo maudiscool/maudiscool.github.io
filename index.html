@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maud Preseun — Aerial Photography &amp; Film</title>
+  <meta name="description" content="Drone photography and 4K aerial film by Maud Preseun, from the mountains of Kyrgyzstan to the coasts of Western Australia and the Azores.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Maud Preseun — Aerial Photography &amp; Film">
+  <meta property="og:description" content="Drone photography and 4K aerial film from Kyrgyzstan, Australia, the Azores, Vietnam and beyond.">
+  <meta property="og:image" content="media/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0d1216">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top">Maud Preseun</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#films" data-show="video">Films</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Introduction">
+      <video class="hero-film" autoplay muted loop playsinline poster="media/hero.jpg" aria-hidden="true"
+             data-src-large="media/hero.mp4" data-src-small="media/hero-720.mp4"></video>
+      <div class="hero-veil"></div>
+      <div class="hero-text">
+        <p class="eyebrow">Aerial photography &amp; film</p>
+        <h1>The world,<br><em>from above.</em></h1>
+        <div class="hero-actions">
+          <a class="button" href="#work">View work</a>
+          <a class="button ghost" href="#films" data-show="video">Watch films</a>
+        </div>
+      </div>
+      <p class="hero-caption">Esperance, Western Australia</p>
+    </section>
+
+    <section class="facts" aria-label="At a glance">
+      <dl>
+        <div><dt id="fact-countries">7</dt><dd>countries</dd></div>
+        <div><dt id="fact-photos">–</dt><dd>photographs</dd></div>
+        <div><dt id="fact-films">–</dt><dd>4K films</dd></div>
+        <div><dt>2023–26</dt><dd>in the air</dd></div>
+      </dl>
+    </section>
+
+    <section class="work" id="work">
+      <span id="films" class="anchor"></span>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Portfolio</p>
+          <h2>Recent work</h2>
+        </div>
+        <div class="filters">
+          <div class="chips" role="group" aria-label="Show" id="type-filter">
+            <button type="button" data-type="all" aria-pressed="true">All</button>
+            <button type="button" data-type="photo" aria-pressed="false">Photos</button>
+            <button type="button" data-type="video" aria-pressed="false">Films</button>
+          </div>
+          <div class="chips" role="group" aria-label="Place" id="place-filter"></div>
+        </div>
+      </div>
+      <ul class="grid" id="grid" aria-live="polite"></ul>
+      <noscript><p class="noscript">Turn on JavaScript to see the gallery.</p></noscript>
+    </section>
+
+    <section class="about" id="about">
+      <figure class="about-image">
+        <img src="media/photos/konorchek-canyons-1600.jpg" alt="Red eroded canyon ridges in Konorchek, Kyrgyzstan" loading="lazy">
+      </figure>
+      <div class="about-text">
+        <p class="eyebrow">About</p>
+        <h2>Patient light, steady hands, and a love for the view nobody else gets.</h2>
+        <p>I'm Maud, a drone photographer and filmmaker. I chase fog, tides and evening light to show places from angles that make people stop and look: the volcanic ridges of the Azores, the salt lakes and turquoise bays of Western Australia, the nomad valleys of Kyrgyzstan.</p>
+        <p>I shoot in 4K for travel and tourism, hospitality, real estate and architecture, events and brands. Have a place or project that would look good from above? Let's talk.</p>
+        <ul class="services">
+          <li>Travel &amp; tourism</li>
+          <li>Real estate &amp; architecture</li>
+          <li>Events</li>
+          <li>Brand &amp; commercial</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">Let's fly</p>
+      <h2>Working on something?</h2>
+      <!-- Your email address: change it in both places on the next line. -->
+      <a class="contact-mail" href="mailto:hello@maudpreseun.com">hello@maudpreseun.com</a>
+      <p class="contact-note">Commissions, licensing and collaborations welcome.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year">2026</span> Maud Preseun</span>
+    <span>Aerial photography &amp; film</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-stage" id="viewer-stage"></div>
+    <div class="viewer-bar">
+      <div class="viewer-caption">
+        <h3 id="viewer-title"></h3>
+        <p id="viewer-meta"></p>
+      </div>
+      <span class="viewer-count" id="viewer-count"></span>
+    </div>
+    <button type="button" class="viewer-btn prev" id="viewer-prev" aria-label="Previous">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button type="button" class="viewer-btn next" id="viewer-next" aria-label="Next">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <button type="button" class="viewer-btn close" id="viewer-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </dialog>
+
+  <script src="js/works.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
