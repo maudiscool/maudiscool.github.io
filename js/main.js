@@ -26,6 +26,25 @@
     }
   }
 
+  // Count the number of countries up from 0 when the numbers come into view
+  const countries = $("#fact-countries");
+  const target = Number(countries.dataset.count);
+  if (!reduceMotion) {
+    countries.textContent = "0";
+    const counter = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      counter.disconnect();
+      const start = Date.now(), length = 1600;
+      const step = () => {
+        const t = Math.min(1, (Date.now() - start) / length);
+        countries.textContent = Math.round(target * (1 - Math.pow(1 - t, 3)));
+        if (t < 1) setTimeout(step, 40);
+      };
+      step();
+    }, { threshold: 0.6 });
+    counter.observe(countries);
+  }
+
   $("#fact-photos").textContent = works.filter((w) => w.type === "photo").length;
   $("#fact-films").textContent = works.filter((w) => w.type === "video").length;
   $("#year").textContent = new Date().getFullYear();
