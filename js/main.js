@@ -29,29 +29,31 @@
     }
   }
 
-  // Count the number of countries up from 0 when the numbers come into view
-  const countries = $("#fact-countries");
-  if (countries && !reduceMotion) {
-    const target = Number(countries.dataset.count);
-    countries.textContent = "0";
+  const setText = (sel, text) => { const el = $(sel); if (el) el.textContent = text; };
+  const setCount = (sel, n) => { const el = $(sel); if (el) el.dataset.count = el.textContent = n; };
+  setCount("#fact-photos", works.filter((w) => w.type === "photo").length);
+  setCount("#fact-films", works.filter((w) => w.type === "video").length);
+  setText("#total-count", works.length);
+
+  // Count the numbers (countries, photographs, films) up from 0 when they come into view
+  const counters = document.querySelectorAll(".facts [data-count]");
+  if (counters.length && !reduceMotion) {
+    counters.forEach((el) => { el.textContent = "0"; });
     const counter = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
       counter.disconnect();
-      const start = Date.now(), length = 1600;
+      const start = Date.now(), length = 1800;
       const step = () => {
         const t = Math.min(1, (Date.now() - start) / length);
-        countries.textContent = Math.round(target * (1 - Math.pow(1 - t, 3)));
+        const eased = 1 - Math.pow(1 - t, 3);
+        counters.forEach((el) => { el.textContent = Math.round(Number(el.dataset.count) * eased); });
         if (t < 1) setTimeout(step, 40);
       };
       step();
     }, { threshold: 0.6 });
-    counter.observe(countries);
+    counter.observe($(".facts"));
   }
 
-  const setText = (sel, text) => { const el = $(sel); if (el) el.textContent = text; };
-  setText("#fact-photos", works.filter((w) => w.type === "photo").length);
-  setText("#fact-films", works.filter((w) => w.type === "video").length);
-  setText("#total-count", works.length);
   setText("#year", new Date().getFullYear());
 
   /* ---------- Filters (portfolio page only) ---------- */
