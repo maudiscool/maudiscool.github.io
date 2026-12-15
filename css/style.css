@@ -199,7 +199,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
 .services li::before { content: "— "; color: var(--gold); }
 @media (max-width: 800px) {
   .about { grid-template-columns: 1fr; }
-  .about-image { aspect-ratio: 16 / 10; }
+  .about-image { max-width: 420px; }
 }
 
 /* Contact */
