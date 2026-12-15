@@ -1074,4 +1074,4 @@ window.WORKS = [
   "thumb": "media/photos/the-jetty-1600.jpg"
  }
 ];
-window.HIGHLIGHTS = ["wild-horses", "lucky-bay", "konorchek-canyons", "crater-ridge", "alpenglow", "salt-lake", "into-the-mist", "falling-water", "green-terraces", "glacier-lake", "shoreline", "lake-pukaki"];
+window.HIGHLIGHTS = ["wild-horses", "lucky-bay", "crater-ridge", "alpenglow", "salt-lake", "into-the-mist", "falling-water", "glacier-lake", "shoreline", "lake-pukaki"];
