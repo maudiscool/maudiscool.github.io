@@ -158,6 +158,7 @@
     if (highlightsOnly) {
       const byId = new Map(works.map((w) => [w.id, w]));
       state.shown = (window.HIGHLIGHTS || []).map((id) => byId.get(id)).filter(Boolean);
+      if (!state.shown.length) state.shown = works.slice(0, 12); // never show an empty section
     } else {
       state.shown = works.filter((w) =>
         (state.type === "all" || w.type === state.type) && (state.place === "all" || w.gallery === state.place));
