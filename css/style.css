@@ -311,3 +311,11 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
   text-underline-offset: .2em; text-decoration-thickness: 1px; transition: color .2s;
 }
 .inline-link:hover { color: var(--gold); }
+
+/* Contact block: compact, with a bigger "Let's fly" */
+.about { padding-bottom: clamp(3rem, 6vw, 4.5rem); }
+.contact { padding: clamp(2.75rem, 5.5vw, 4.25rem) var(--pad) clamp(2.5rem, 5vw, 3.75rem); }
+.contact .eyebrow { font-size: clamp(1rem, 1.7vw, 1.4rem); letter-spacing: .35em; margin-bottom: 1.1rem; }
+.contact h2 { margin-bottom: 1.25rem; }
+.contact-mail { font-size: clamp(1.6rem, 4.6vw, 3.6rem); }
+.contact-note { margin: 1.25rem 0 0; }
