@@ -304,3 +304,10 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
 .work.page-top { padding-top: clamp(7rem, 14vw, 10rem); }
 .contact.compact { padding-block: clamp(4rem, 9vw, 6rem); }
 .contact.compact h2 { margin-bottom: 2rem; }
+
+/* Underlined link inside running text, e.g. "Let's talk" in About */
+.inline-link {
+  color: var(--fg); text-decoration: underline; text-decoration-color: var(--gold);
+  text-underline-offset: .2em; text-decoration-thickness: 1px; transition: color .2s;
+}
+.inline-link:hover { color: var(--gold); }
