@@ -53,7 +53,7 @@
       .atmosphereAltitude(0.18)
       .pointsData(pins)
       .pointLat("lat").pointLng("lon")
-      .pointColor(() => "#e0ad5a")
+      .pointColor(() => "#e63b2e")
       .pointAltitude(0.03)
       .pointRadius((p) => 0.9 + Math.sqrt(p.items.length) * 0.22)
       .pointsMerge(false)
@@ -61,7 +61,7 @@
       .onPointClick((p) => select(p))
       .ringsData(reduceMotion ? [] : pins)
       .ringLat("lat").ringLng("lon")
-      .ringColor(() => (t) => `rgba(224, 173, 90, ${1 - t})`)
+      .ringColor(() => (t) => `rgba(230, 59, 46, ${1 - t})`)
       .ringMaxRadius(4)
       .ringPropagationSpeed(1.4)
       .ringRepeatPeriod(1800);
