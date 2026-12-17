@@ -46,6 +46,20 @@ To change the highlights on the home page, edit `highlights.txt` (one id per lin
 
 To change the text, the email address or the about section, edit `index.html`. To change the hero film, set `HERO_SOURCE` in `tools/build.py`, delete `media/hero*`, and rebuild.
 
+## Globe page
+
+`globe.html` shows a globe with a pin for each place. The places come from
+`media.txt`, and their positions are in `places.txt` (place | latitude | longitude).
+If you add work from a new place, add a line for it to `places.txt` and run
+`python3 tools/build.py` again. The globe code and earth pictures are in `vendor/`.
+
+## Contact form
+
+The form on the home page sends messages to your email through formsubmit.co
+(free, no account). The very first message triggers an email from FormSubmit
+asking you to confirm. Click the link in it once, and after that every message
+arrives in your inbox.
+
 ## Try it locally
 
 ```sh

@@ -98,7 +98,7 @@ def window(src, start):
 def stamp_versions():
     """Give css/js links a ?v=<fingerprint> so browsers never mix old and new files."""
     import hashlib
-    assets = ["css/style.css", "js/main.js", "js/works.js"]
+    assets = ["css/style.css", "js/main.js", "js/works.js", "js/globe.js"]
     digest = hashlib.sha1(b"".join((SITE / a).read_bytes() for a in assets)).hexdigest()[:8]
     for page in SITE.glob("*.html"):
         html = page.read_text()
@@ -166,6 +166,17 @@ def main():
         begin, length = window(hero_src, "")
         run(BIN / "clip", hero_src, hero, begin, length, *HERO, hero_poster)
         run(BIN / "clip", hero_src, hero_small, begin, length, *FILM_PREVIEW)
+
+    coords = {}
+    for l in (SITE / "places.txt").read_text().splitlines():
+        if l.strip() and not l.startswith("#"):
+            name, lat, lon = [p.strip() for p in l.split("|")]
+            coords[name] = (float(lat), float(lon))
+    missing = sorted({w["place"] for w in works} - coords.keys())
+    if missing:
+        sys.exit("places.txt has no coordinates for: " + "; ".join(missing))
+    for w in works:
+        w["lat"], w["lon"] = coords[w["place"]]
 
     ids = {w["id"] for w in works}
     highlights = [l.strip() for l in (SITE / "highlights.txt").read_text().splitlines()

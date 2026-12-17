@@ -166,17 +166,19 @@
     grid.replaceChildren(...state.shown.map(tile));
   }
 
-  if (!grid) return;
-  if (location.hash === "#films" && typeFilter) state.type = "video", press(typeFilter, "type", "video");
-  render();
+  if (grid) {
+    if (location.hash === "#films" && typeFilter) state.type = "video", press(typeFilter, "type", "video");
+    render();
+  }
 
   /* ---------- Viewer ---------- */
   const viewer = $("#viewer");
   const stage = $("#viewer-stage");
   let current = 0;
+  let viewerList = [];
 
   function show(i, dir) {
-    const list = state.shown;
+    const list = viewerList;
     current = (i + list.length) % list.length;
     const w = list[current];
     let el;
@@ -208,11 +210,15 @@
     if (next && next.type === "photo") new Image().src = next.src;
   }
 
-  function openViewer(i) {
+  function openViewer(i, list) {
+    viewerList = list || state.shown;
     show(i, 0);
     viewer.showModal();
     document.body.style.overflow = "hidden";
   }
+
+  // The globe page opens the viewer with its own list of photos and films
+  window.openViewer = openViewer;
 
   viewer.addEventListener("close", () => {
     stage.replaceChildren();
@@ -234,5 +240,38 @@
     const dx = e.changedTouches[0].clientX - touchX;
     if (Math.abs(dx) > 50) show(current + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
     touchX = null;
+  });
+})();
+
+// Contact form: send in the background and show a short note instead of leaving the page.
+(function () {
+  const form = document.getElementById("contact-form");
+  if (!form || !window.fetch) return;
+  const status = document.getElementById("form-status");
+  const button = form.querySelector(".form-send");
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (form._honey.value) return;
+    const subject = form.subject.value.trim();
+    form._subject.value = subject ? "Website: " + subject : "New message from your website";
+    button.disabled = true;
+    status.className = "form-status";
+    status.textContent = "Sending…";
+    try {
+      const res = await fetch(form.action.replace("formsubmit.co/", "formsubmit.co/ajax/"), {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form)
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) === "false") throw new Error(data.message || "failed");
+      form.reset();
+      status.className = "form-status ok";
+      status.textContent = "Thanks! Your message is on its way. I'll get back to you soon.";
+    } catch (err) {
+      status.textContent = "That didn't work. Please email me at maudpreseun@gmail.com instead.";
+    } finally {
+      button.disabled = false;
+    }
   });
 })();

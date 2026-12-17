@@ -1,0 +1,34 @@
+# Where each place is, for the globe. place | latitude | longitude
+# The place names must match the "place" field in media.txt.
+# Rounded to one decimal (about 10 km), so no exact spots are published.
+
+Song-Köl region, Kyrgyzstan | 42.0 | 75.1
+Konorchek, Kyrgyzstan | 42.6 | 75.8
+Naryn region, Kyrgyzstan | 41.1 | 76.5
+Terskey Ala-Too, near Karakol, Kyrgyzstan | 42.3 | 78.5
+Orto-Tokoy, Kyrgyzstan | 42.3 | 75.9
+Issyk-Kul south shore, Kyrgyzstan | 42.2 | 77.0
+At-Bashy, Kyrgyzstan | 41.3 | 76.4
+Eastern Kyrgyzstan | 42.1 | 79.2
+Lucky Bay, Cape Le Grand, WA | -34.0 | 122.2
+Esperance, WA | -33.9 | 121.8
+Esperance region, WA | -33.9 | 122.0
+Cape Le Grand, WA | -33.9 | 122.1
+Pilbara, WA | -21.5 | 120.1
+Lake Ballard, WA | -29.5 | 120.6
+Mount Augustus, WA | -24.3 | 116.9
+Broome, WA | -18.0 | 122.2
+Ningaloo Coast, WA | -22.6 | 113.7
+Azores, Portugal | 37.8 | -25.5
+Faial, Azores, Portugal | 38.6 | -28.7
+Flores, Azores, Portugal | 39.4 | -31.2
+Terceira, Azores, Portugal | 38.7 | -27.2
+Hà Giang, Vietnam | 23.0 | 105.0
+Cao Bằng, Vietnam | 22.8 | 106.6
+K'gari, QLD | -25.2 | 153.3
+Noosa, QLD | -26.4 | 153.1
+Coffs Coast, NSW | -30.2 | 153.2
+Lake Pukaki, New Zealand | -44.0 | 170.1
+Lake Tekapo, New Zealand | -44.0 | 170.6
+Rarotonga, Cook Islands | -21.2 | -159.8
+Koh Rong Sanloem, Cambodia | 10.6 | 103.3

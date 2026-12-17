@@ -12,7 +12,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/wild-horses-4k.mp4",
   "preview": "media/films/wild-horses-720.mp4",
-  "poster": "media/films/wild-horses.jpg"
+  "poster": "media/films/wild-horses.jpg",
+  "lat": 42.0,
+  "lon": 75.1
  },
  {
   "type": "photo",
@@ -25,7 +27,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/konorchek-canyons.jpg",
-  "thumb": "media/photos/konorchek-canyons-1600.jpg"
+  "thumb": "media/photos/konorchek-canyons-1600.jpg",
+  "lat": 42.6,
+  "lon": 75.8
  },
  {
   "type": "photo",
@@ -38,7 +42,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/yurt-camp.jpg",
-  "thumb": "media/photos/yurt-camp-1600.jpg"
+  "thumb": "media/photos/yurt-camp-1600.jpg",
+  "lat": 42.0,
+  "lon": 75.1
  },
  {
   "type": "video",
@@ -52,7 +58,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/nomad-camp-4k.mp4",
   "preview": "media/films/nomad-camp-720.mp4",
-  "poster": "media/films/nomad-camp.jpg"
+  "poster": "media/films/nomad-camp.jpg",
+  "lat": 42.0,
+  "lon": 75.1
  },
  {
   "type": "photo",
@@ -65,7 +73,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/alpenglow.jpg",
-  "thumb": "media/photos/alpenglow-1600.jpg"
+  "thumb": "media/photos/alpenglow-1600.jpg",
+  "lat": 41.1,
+  "lon": 76.5
  },
  {
   "type": "photo",
@@ -78,7 +88,9 @@ window.WORKS = [
   "w": 3841,
   "h": 2161,
   "src": "media/photos/glacier-lake.jpg",
-  "thumb": "media/photos/glacier-lake-1600.jpg"
+  "thumb": "media/photos/glacier-lake-1600.jpg",
+  "lat": 42.3,
+  "lon": 78.5
  },
  {
   "type": "video",
@@ -92,7 +104,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/open-road-4k.mp4",
   "preview": "media/films/open-road-720.mp4",
-  "poster": "media/films/open-road.jpg"
+  "poster": "media/films/open-road.jpg",
+  "lat": 41.1,
+  "lon": 76.5
  },
  {
   "type": "photo",
@@ -105,7 +119,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/evening-descent.jpg",
-  "thumb": "media/photos/evening-descent-1600.jpg"
+  "thumb": "media/photos/evening-descent-1600.jpg",
+  "lat": 42.3,
+  "lon": 75.9
  },
  {
   "type": "photo",
@@ -118,7 +134,9 @@ window.WORKS = [
   "w": 2145,
   "h": 3815,
   "src": "media/photos/hidden-lake.jpg",
-  "thumb": "media/photos/hidden-lake-1600.jpg"
+  "thumb": "media/photos/hidden-lake-1600.jpg",
+  "lat": 41.1,
+  "lon": 76.5
  },
  {
   "type": "video",
@@ -132,7 +150,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/red-canyon-4k.mp4",
   "preview": "media/films/red-canyon-720.mp4",
-  "poster": "media/films/red-canyon.jpg"
+  "poster": "media/films/red-canyon.jpg",
+  "lat": 42.2,
+  "lon": 77.0
  },
  {
   "type": "photo",
@@ -145,7 +165,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/canyon-river.jpg",
-  "thumb": "media/photos/canyon-river-1600.jpg"
+  "thumb": "media/photos/canyon-river-1600.jpg",
+  "lat": 42.2,
+  "lon": 77.0
  },
  {
   "type": "photo",
@@ -158,7 +180,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/badlands.jpg",
-  "thumb": "media/photos/badlands-1600.jpg"
+  "thumb": "media/photos/badlands-1600.jpg",
+  "lat": 42.2,
+  "lon": 77.0
  },
  {
   "type": "video",
@@ -172,7 +196,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/ridgeline-4k.mp4",
   "preview": "media/films/ridgeline-720.mp4",
-  "poster": "media/films/ridgeline.jpg"
+  "poster": "media/films/ridgeline.jpg",
+  "lat": 42.2,
+  "lon": 77.0
  },
  {
   "type": "photo",
@@ -185,7 +211,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/highland-valley.jpg",
-  "thumb": "media/photos/highland-valley-1600.jpg"
+  "thumb": "media/photos/highland-valley-1600.jpg",
+  "lat": 42.0,
+  "lon": 75.1
  },
  {
   "type": "photo",
@@ -198,7 +226,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/camp-at-sunset.jpg",
-  "thumb": "media/photos/camp-at-sunset-1600.jpg"
+  "thumb": "media/photos/camp-at-sunset-1600.jpg",
+  "lat": 42.0,
+  "lon": 75.1
  },
  {
   "type": "video",
@@ -212,7 +242,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/into-the-steppe-4k.mp4",
   "preview": "media/films/into-the-steppe-720.mp4",
-  "poster": "media/films/into-the-steppe.jpg"
+  "poster": "media/films/into-the-steppe.jpg",
+  "lat": 41.1,
+  "lon": 76.5
  },
  {
   "type": "photo",
@@ -225,7 +257,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/mountain-tracks.jpg",
-  "thumb": "media/photos/mountain-tracks-1600.jpg"
+  "thumb": "media/photos/mountain-tracks-1600.jpg",
+  "lat": 42.0,
+  "lon": 75.1
  },
  {
   "type": "photo",
@@ -238,7 +272,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/riverside-evening.jpg",
-  "thumb": "media/photos/riverside-evening-1600.jpg"
+  "thumb": "media/photos/riverside-evening-1600.jpg",
+  "lat": 42.0,
+  "lon": 75.1
  },
  {
   "type": "photo",
@@ -251,7 +287,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/green-ridges.jpg",
-  "thumb": "media/photos/green-ridges-1600.jpg"
+  "thumb": "media/photos/green-ridges-1600.jpg",
+  "lat": 41.3,
+  "lon": 76.4
  },
  {
   "type": "photo",
@@ -264,7 +302,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/valley-road.jpg",
-  "thumb": "media/photos/valley-road-1600.jpg"
+  "thumb": "media/photos/valley-road-1600.jpg",
+  "lat": 41.1,
+  "lon": 76.5
  },
  {
   "type": "video",
@@ -278,7 +318,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/canyon-road-4k.mp4",
   "preview": "media/films/canyon-road-720.mp4",
-  "poster": "media/films/canyon-road.jpg"
+  "poster": "media/films/canyon-road.jpg",
+  "lat": 42.1,
+  "lon": 79.2
  },
  {
   "type": "photo",
@@ -291,7 +333,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/lake-below-the-ice.jpg",
-  "thumb": "media/photos/lake-below-the-ice-1600.jpg"
+  "thumb": "media/photos/lake-below-the-ice-1600.jpg",
+  "lat": 42.3,
+  "lon": 78.5
  },
  {
   "type": "photo",
@@ -304,7 +348,9 @@ window.WORKS = [
   "w": 2304,
   "h": 4096,
   "src": "media/photos/glacier-lake-vertical.jpg",
-  "thumb": "media/photos/glacier-lake-vertical-1600.jpg"
+  "thumb": "media/photos/glacier-lake-vertical-1600.jpg",
+  "lat": 42.3,
+  "lon": 78.5
  },
  {
   "type": "video",
@@ -318,7 +364,9 @@ window.WORKS = [
   "h": 1920,
   "src": "media/films/valley-floor-4k.mp4",
   "preview": "media/films/valley-floor-720.mp4",
-  "poster": "media/films/valley-floor.jpg"
+  "poster": "media/films/valley-floor.jpg",
+  "lat": 42.1,
+  "lon": 79.2
  },
  {
   "type": "photo",
@@ -331,7 +379,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/river-valley.jpg",
-  "thumb": "media/photos/river-valley-1600.jpg"
+  "thumb": "media/photos/river-valley-1600.jpg",
+  "lat": 42.1,
+  "lon": 79.2
  },
  {
   "type": "video",
@@ -345,7 +395,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/concrete-ruins-4k.mp4",
   "preview": "media/films/concrete-ruins-720.mp4",
-  "poster": "media/films/concrete-ruins.jpg"
+  "poster": "media/films/concrete-ruins.jpg",
+  "lat": 42.1,
+  "lon": 79.2
  },
  {
   "type": "photo",
@@ -358,7 +410,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/lucky-bay.jpg",
-  "thumb": "media/photos/lucky-bay-1600.jpg"
+  "thumb": "media/photos/lucky-bay-1600.jpg",
+  "lat": -34.0,
+  "lon": 122.2
  },
  {
   "type": "video",
@@ -372,7 +426,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/turquoise-surf-4k.mp4",
   "preview": "media/films/turquoise-surf-720.mp4",
-  "poster": "media/films/turquoise-surf.jpg"
+  "poster": "media/films/turquoise-surf.jpg",
+  "lat": -33.9,
+  "lon": 121.8
  },
  {
   "type": "photo",
@@ -385,7 +441,9 @@ window.WORKS = [
   "w": 3446,
   "h": 1938,
   "src": "media/photos/outback-track.jpg",
-  "thumb": "media/photos/outback-track-1600.jpg"
+  "thumb": "media/photos/outback-track-1600.jpg",
+  "lat": -21.5,
+  "lon": 120.1
  },
  {
   "type": "photo",
@@ -398,7 +456,9 @@ window.WORKS = [
   "w": 3596,
   "h": 2022,
   "src": "media/photos/twilight-beach.jpg",
-  "thumb": "media/photos/twilight-beach-1600.jpg"
+  "thumb": "media/photos/twilight-beach-1600.jpg",
+  "lat": -33.9,
+  "lon": 121.8
  },
  {
   "type": "photo",
@@ -411,7 +471,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/salt-lake.jpg",
-  "thumb": "media/photos/salt-lake-1600.jpg"
+  "thumb": "media/photos/salt-lake-1600.jpg",
+  "lat": -29.5,
+  "lon": 120.6
  },
  {
   "type": "video",
@@ -425,7 +487,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/shoreline-4k.mp4",
   "preview": "media/films/shoreline-720.mp4",
-  "poster": "media/films/shoreline.jpg"
+  "poster": "media/films/shoreline.jpg",
+  "lat": -33.9,
+  "lon": 122.0
  },
  {
   "type": "photo",
@@ -438,7 +502,9 @@ window.WORKS = [
   "w": 3613,
   "h": 2032,
   "src": "media/photos/mount-augustus.jpg",
-  "thumb": "media/photos/mount-augustus-1600.jpg"
+  "thumb": "media/photos/mount-augustus-1600.jpg",
+  "lat": -24.3,
+  "lon": 116.9
  },
  {
   "type": "photo",
@@ -451,7 +517,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/red-cliffs.jpg",
-  "thumb": "media/photos/red-cliffs-1600.jpg"
+  "thumb": "media/photos/red-cliffs-1600.jpg",
+  "lat": -18.0,
+  "lon": 122.2
  },
  {
   "type": "video",
@@ -465,7 +533,9 @@ window.WORKS = [
   "h": 1079,
   "src": "media/films/red-country-4k.mp4",
   "preview": "media/films/red-country-720.mp4",
-  "poster": "media/films/red-country.jpg"
+  "poster": "media/films/red-country.jpg",
+  "lat": -21.5,
+  "lon": 120.1
  },
  {
   "type": "photo",
@@ -478,7 +548,9 @@ window.WORKS = [
   "w": 3531,
   "h": 1986,
   "src": "media/photos/ningaloo-coast.jpg",
-  "thumb": "media/photos/ningaloo-coast-1600.jpg"
+  "thumb": "media/photos/ningaloo-coast-1600.jpg",
+  "lat": -22.6,
+  "lon": 113.7
  },
  {
   "type": "photo",
@@ -491,7 +563,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/cape-le-grand.jpg",
-  "thumb": "media/photos/cape-le-grand-1600.jpg"
+  "thumb": "media/photos/cape-le-grand-1600.jpg",
+  "lat": -33.9,
+  "lon": 122.1
  },
  {
   "type": "photo",
@@ -504,7 +578,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/pilbara-hills.jpg",
-  "thumb": "media/photos/pilbara-hills-1600.jpg"
+  "thumb": "media/photos/pilbara-hills-1600.jpg",
+  "lat": -21.5,
+  "lon": 120.1
  },
  {
   "type": "video",
@@ -518,7 +594,9 @@ window.WORKS = [
   "h": 1079,
   "src": "media/films/across-the-pilbara-4k.mp4",
   "preview": "media/films/across-the-pilbara-720.mp4",
-  "poster": "media/films/across-the-pilbara.jpg"
+  "poster": "media/films/across-the-pilbara.jpg",
+  "lat": -21.5,
+  "lon": 120.1
  },
  {
   "type": "photo",
@@ -531,7 +609,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/snake-hill.jpg",
-  "thumb": "media/photos/snake-hill-1600.jpg"
+  "thumb": "media/photos/snake-hill-1600.jpg",
+  "lat": -29.5,
+  "lon": 120.6
  },
  {
   "type": "photo",
@@ -544,7 +624,9 @@ window.WORKS = [
   "w": 2304,
   "h": 4096,
   "src": "media/photos/salt-flat-vertical.jpg",
-  "thumb": "media/photos/salt-flat-vertical-1600.jpg"
+  "thumb": "media/photos/salt-flat-vertical-1600.jpg",
+  "lat": -29.5,
+  "lon": 120.6
  },
  {
   "type": "video",
@@ -558,7 +640,9 @@ window.WORKS = [
   "h": 1920,
   "src": "media/films/lucky-bay-vertical-4k.mp4",
   "preview": "media/films/lucky-bay-vertical-720.mp4",
-  "poster": "media/films/lucky-bay-vertical.jpg"
+  "poster": "media/films/lucky-bay-vertical.jpg",
+  "lat": -34.0,
+  "lon": 122.2
  },
  {
   "type": "photo",
@@ -571,7 +655,9 @@ window.WORKS = [
   "w": 4096,
   "h": 2304,
   "src": "media/photos/salt-patterns.jpg",
-  "thumb": "media/photos/salt-patterns-1600.jpg"
+  "thumb": "media/photos/salt-patterns-1600.jpg",
+  "lat": -29.5,
+  "lon": 120.6
  },
  {
   "type": "photo",
@@ -584,7 +670,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/into-the-mist.jpg",
-  "thumb": "media/photos/into-the-mist-1600.jpg"
+  "thumb": "media/photos/into-the-mist-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "video",
@@ -598,7 +686,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/crater-ridge-4k.mp4",
   "preview": "media/films/crater-ridge-720.mp4",
-  "poster": "media/films/crater-ridge.jpg"
+  "poster": "media/films/crater-ridge.jpg",
+  "lat": 38.6,
+  "lon": -28.7
  },
  {
   "type": "photo",
@@ -611,7 +701,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/tea-plantation.jpg",
-  "thumb": "media/photos/tea-plantation-1600.jpg"
+  "thumb": "media/photos/tea-plantation-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "photo",
@@ -624,7 +716,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/waterfall-wall.jpg",
-  "thumb": "media/photos/waterfall-wall-1600.jpg"
+  "thumb": "media/photos/waterfall-wall-1600.jpg",
+  "lat": 39.4,
+  "lon": -31.2
  },
  {
   "type": "photo",
@@ -637,7 +731,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/atlantic-waves.jpg",
-  "thumb": "media/photos/atlantic-waves-1600.jpg"
+  "thumb": "media/photos/atlantic-waves-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "video",
@@ -651,7 +747,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/black-sand-4k.mp4",
   "preview": "media/films/black-sand-720.mp4",
-  "poster": "media/films/black-sand.jpg"
+  "poster": "media/films/black-sand.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "photo",
@@ -664,7 +762,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/ridge-road.jpg",
-  "thumb": "media/photos/ridge-road-1600.jpg"
+  "thumb": "media/photos/ridge-road-1600.jpg",
+  "lat": 38.6,
+  "lon": -28.7
  },
  {
   "type": "photo",
@@ -677,7 +777,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/above-the-clouds.jpg",
-  "thumb": "media/photos/above-the-clouds-1600.jpg"
+  "thumb": "media/photos/above-the-clouds-1600.jpg",
+  "lat": 38.6,
+  "lon": -28.7
  },
  {
   "type": "video",
@@ -691,7 +793,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/the-caldera-4k.mp4",
   "preview": "media/films/the-caldera-720.mp4",
-  "poster": "media/films/the-caldera.jpg"
+  "poster": "media/films/the-caldera.jpg",
+  "lat": 38.6,
+  "lon": -28.7
  },
  {
   "type": "photo",
@@ -704,7 +808,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/edge-of-the-atlantic.jpg",
-  "thumb": "media/photos/edge-of-the-atlantic-1600.jpg"
+  "thumb": "media/photos/edge-of-the-atlantic-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "photo",
@@ -717,7 +823,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/forest-path.jpg",
-  "thumb": "media/photos/forest-path-1600.jpg"
+  "thumb": "media/photos/forest-path-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "video",
@@ -731,7 +839,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/falling-water-4k.mp4",
   "preview": "media/films/falling-water-720.mp4",
-  "poster": "media/films/falling-water.jpg"
+  "poster": "media/films/falling-water.jpg",
+  "lat": 39.4,
+  "lon": -31.2
  },
  {
   "type": "photo",
@@ -744,7 +854,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/cliffs-of-flores.jpg",
-  "thumb": "media/photos/cliffs-of-flores-1600.jpg"
+  "thumb": "media/photos/cliffs-of-flores-1600.jpg",
+  "lat": 39.4,
+  "lon": -31.2
  },
  {
   "type": "photo",
@@ -757,7 +869,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/tea-hills.jpg",
-  "thumb": "media/photos/tea-hills-1600.jpg"
+  "thumb": "media/photos/tea-hills-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "photo",
@@ -770,7 +884,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/turquoise-surf-2.jpg",
-  "thumb": "media/photos/turquoise-surf-2-1600.jpg"
+  "thumb": "media/photos/turquoise-surf-2-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "photo",
@@ -783,7 +899,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/terceira-highlands.jpg",
-  "thumb": "media/photos/terceira-highlands-1600.jpg"
+  "thumb": "media/photos/terceira-highlands-1600.jpg",
+  "lat": 38.7,
+  "lon": -27.2
  },
  {
   "type": "video",
@@ -797,7 +915,9 @@ window.WORKS = [
   "h": 1079,
   "src": "media/films/cloud-line-4k.mp4",
   "preview": "media/films/cloud-line-720.mp4",
-  "poster": "media/films/cloud-line.jpg"
+  "poster": "media/films/cloud-line.jpg",
+  "lat": 38.6,
+  "lon": -28.7
  },
  {
   "type": "photo",
@@ -810,7 +930,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/red-road.jpg",
-  "thumb": "media/photos/red-road-1600.jpg"
+  "thumb": "media/photos/red-road-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "photo",
@@ -823,7 +945,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/tea-and-forest.jpg",
-  "thumb": "media/photos/tea-and-forest-1600.jpg"
+  "thumb": "media/photos/tea-and-forest-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "photo",
@@ -836,7 +960,9 @@ window.WORKS = [
   "w": 1266,
   "h": 2250,
   "src": "media/photos/crater-rim-vertical.jpg",
-  "thumb": "media/photos/crater-rim-vertical-1600.jpg"
+  "thumb": "media/photos/crater-rim-vertical-1600.jpg",
+  "lat": 38.6,
+  "lon": -28.7
  },
  {
   "type": "photo",
@@ -849,7 +975,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/misty-canopy.jpg",
-  "thumb": "media/photos/misty-canopy-1600.jpg"
+  "thumb": "media/photos/misty-canopy-1600.jpg",
+  "lat": 37.8,
+  "lon": -25.5
  },
  {
   "type": "photo",
@@ -862,7 +990,9 @@ window.WORKS = [
   "w": 1264,
   "h": 2247,
   "src": "media/photos/terceira-vertical.jpg",
-  "thumb": "media/photos/terceira-vertical-1600.jpg"
+  "thumb": "media/photos/terceira-vertical-1600.jpg",
+  "lat": 38.7,
+  "lon": -27.2
  },
  {
   "type": "photo",
@@ -875,7 +1005,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/green-terraces.jpg",
-  "thumb": "media/photos/green-terraces-1600.jpg"
+  "thumb": "media/photos/green-terraces-1600.jpg",
+  "lat": 23.0,
+  "lon": 105.0
  },
  {
   "type": "photo",
@@ -888,7 +1020,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/rice-fields.jpg",
-  "thumb": "media/photos/rice-fields-1600.jpg"
+  "thumb": "media/photos/rice-fields-1600.jpg",
+  "lat": 22.8,
+  "lon": 106.6
  },
  {
   "type": "photo",
@@ -901,7 +1035,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/karst-peaks.jpg",
-  "thumb": "media/photos/karst-peaks-1600.jpg"
+  "thumb": "media/photos/karst-peaks-1600.jpg",
+  "lat": 22.8,
+  "lon": 106.6
  },
  {
   "type": "photo",
@@ -914,7 +1050,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/terraced-valley.jpg",
-  "thumb": "media/photos/terraced-valley-1600.jpg"
+  "thumb": "media/photos/terraced-valley-1600.jpg",
+  "lat": 23.0,
+  "lon": 105.0
  },
  {
   "type": "photo",
@@ -927,7 +1065,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/mountain-road.jpg",
-  "thumb": "media/photos/mountain-road-1600.jpg"
+  "thumb": "media/photos/mountain-road-1600.jpg",
+  "lat": 22.8,
+  "lon": 106.6
  },
  {
   "type": "photo",
@@ -940,7 +1080,9 @@ window.WORKS = [
   "w": 1266,
   "h": 2250,
   "src": "media/photos/karst-valley-vertical.jpg",
-  "thumb": "media/photos/karst-valley-vertical-1600.jpg"
+  "thumb": "media/photos/karst-valley-vertical-1600.jpg",
+  "lat": 22.8,
+  "lon": 106.6
  },
  {
   "type": "photo",
@@ -953,7 +1095,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/the-maheno-wreck.jpg",
-  "thumb": "media/photos/the-maheno-wreck-1600.jpg"
+  "thumb": "media/photos/the-maheno-wreck-1600.jpg",
+  "lat": -25.2,
+  "lon": 153.3
  },
  {
   "type": "photo",
@@ -966,7 +1110,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/river-mouth.jpg",
-  "thumb": "media/photos/river-mouth-1600.jpg"
+  "thumb": "media/photos/river-mouth-1600.jpg",
+  "lat": -26.4,
+  "lon": 153.1
  },
  {
   "type": "video",
@@ -980,7 +1126,9 @@ window.WORKS = [
   "h": 1080,
   "src": "media/films/seventy-five-mile-beach-4k.mp4",
   "preview": "media/films/seventy-five-mile-beach-720.mp4",
-  "poster": "media/films/seventy-five-mile-beach.jpg"
+  "poster": "media/films/seventy-five-mile-beach.jpg",
+  "lat": -25.2,
+  "lon": 153.3
  },
  {
   "type": "photo",
@@ -993,7 +1141,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/kangaroos.jpg",
-  "thumb": "media/photos/kangaroos-1600.jpg"
+  "thumb": "media/photos/kangaroos-1600.jpg",
+  "lat": -30.2,
+  "lon": 153.2
  },
  {
   "type": "photo",
@@ -1006,7 +1156,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/surf-line.jpg",
-  "thumb": "media/photos/surf-line-1600.jpg"
+  "thumb": "media/photos/surf-line-1600.jpg",
+  "lat": -30.2,
+  "lon": 153.2
  },
  {
   "type": "photo",
@@ -1019,7 +1171,9 @@ window.WORKS = [
   "w": 4000,
   "h": 2250,
   "src": "media/photos/beach-colours.jpg",
-  "thumb": "media/photos/beach-colours-1600.jpg"
+  "thumb": "media/photos/beach-colours-1600.jpg",
+  "lat": -25.2,
+  "lon": 153.3
  },
  {
   "type": "photo",
@@ -1032,7 +1186,9 @@ window.WORKS = [
   "w": 4000,
   "h": 3000,
   "src": "media/photos/lake-pukaki.jpg",
-  "thumb": "media/photos/lake-pukaki-1600.jpg"
+  "thumb": "media/photos/lake-pukaki-1600.jpg",
+  "lat": -44.0,
+  "lon": 170.1
  },
  {
   "type": "photo",
@@ -1045,7 +1201,9 @@ window.WORKS = [
   "w": 3859,
   "h": 2894,
   "src": "media/photos/lake-tekapo.jpg",
-  "thumb": "media/photos/lake-tekapo-1600.jpg"
+  "thumb": "media/photos/lake-tekapo-1600.jpg",
+  "lat": -44.0,
+  "lon": 170.6
  },
  {
   "type": "photo",
@@ -1058,7 +1216,9 @@ window.WORKS = [
   "w": 3922,
   "h": 2942,
   "src": "media/photos/rarotonga.jpg",
-  "thumb": "media/photos/rarotonga-1600.jpg"
+  "thumb": "media/photos/rarotonga-1600.jpg",
+  "lat": -21.2,
+  "lon": -159.8
  },
  {
   "type": "photo",
@@ -1071,7 +1231,9 @@ window.WORKS = [
   "w": 1688,
   "h": 3000,
   "src": "media/photos/the-jetty.jpg",
-  "thumb": "media/photos/the-jetty-1600.jpg"
+  "thumb": "media/photos/the-jetty-1600.jpg",
+  "lat": 10.6,
+  "lon": 103.3
  }
 ];
 window.HIGHLIGHTS = ["wild-horses", "lucky-bay", "crater-ridge", "alpenglow", "salt-lake", "into-the-mist", "falling-water", "glacier-lake", "shoreline", "lake-pukaki"];

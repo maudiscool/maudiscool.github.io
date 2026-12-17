@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=e65b7a4a">
+  <link rel="stylesheet" href="css/style.css?v=9c1c48e2">
 </head>
 <body>
   <a class="skip" href="#highlights">Skip to highlights</a>
@@ -25,7 +25,7 @@
     <nav aria-label="Main">
       <a href="#highlights" class="nav-highlights">Highlights</a>
       <a href="work.html">Portfolio</a>
-      <a href="work.html#films">Films</a>
+      <a href="globe.html">Globe</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -78,14 +78,14 @@
       </figure>
       <div class="about-text">
         <p class="eyebrow">About</p>
-        <h2>Patient light, steady hands, and a love for the view nobody else gets.</h2>
-        <p>I'm Maud, a drone photographer and filmmaker. I chase fog, tides and evening light to show places from angles that make people stop and look: the volcanic ridges of the Azores, the salt lakes and turquoise bays of Western Australia, the nomad valleys of Kyrgyzstan.</p>
-        <p>I shoot in 4K for travel and tourism, hospitality, real estate and architecture, events and brands. Have a place or project that would look good from above? Let's <a class="inline-link" href="mailto:maudpreseun@gmail.com">talk</a>.</p>
+        <h2>Hi, I'm Maud.</h2>
+        <p>I've been flying drones on my travels since 2022. So far that's taken me to 12 countries, from the misty forests of the Azores to the mountains of Kyrgyzstan and the coast of Western Australia.</p>
+        <p>Most of what I shoot is travel, scenery and nature. I also film events and work with hotels and other hospitality businesses. Everything is shot in 4K. I haven't done real estate yet, but I'm open to it, and to anything else you have in mind. Got an idea? Let's <a class="inline-link" href="mailto:maudpreseun@gmail.com">talk</a>.</p>
         <ul class="services">
-          <li>Travel &amp; tourism</li>
-          <li>Real estate &amp; architecture</li>
+          <li>Travel</li>
+          <li>Scenery &amp; nature</li>
           <li>Events</li>
-          <li>Brand &amp; commercial</li>
+          <li>Hospitality</li>
         </ul>
       </div>
     </section>
@@ -95,7 +95,27 @@
       <h2>Working on something?</h2>
       <!-- Your email address: change it in both places on the next line. -->
       <a class="contact-mail" href="mailto:maudpreseun@gmail.com">maudpreseun@gmail.com</a>
-      <p class="contact-note">Commissions, licensing and collaborations welcome.</p>
+      <p class="contact-note">Happy to hear about any project, big or small.</p>
+
+      <!-- Messages from this form are sent to the email address in "action" (via formsubmit.co). -->
+      <form class="contact-form" id="contact-form" action="https://formsubmit.co/maudpreseun@gmail.com" method="POST">
+        <p class="form-intro">Or send me a message here.</p>
+        <div class="form-row">
+          <label>Name<input type="text" name="name" autocomplete="name"></label>
+          <label><span>Email <span class="req">*</span></span><input type="email" name="email" autocomplete="email" required></label>
+        </div>
+        <div class="form-row">
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel"></label>
+          <label>Subject<input type="text" name="subject"></label>
+        </div>
+        <label>Message<textarea name="message" rows="5"></textarea></label>
+        <input type="hidden" name="_subject" value="New message from your website">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://maudiscool.github.io/#contact">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="form-send">Send message</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
     </section>
   </main>
 
@@ -125,7 +145,7 @@
     </button>
   </dialog>
 
-  <script src="js/works.js?v=e65b7a4a"></script>
-  <script src="js/main.js?v=e65b7a4a"></script>
+  <script src="js/works.js?v=9c1c48e2"></script>
+  <script src="js/main.js?v=9c1c48e2"></script>
 </body>
 </html>
