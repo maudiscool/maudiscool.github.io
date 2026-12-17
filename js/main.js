@@ -271,7 +271,7 @@
       status.className = "form-status ok";
       status.textContent = "Thanks! Your message is on its way. I'll get back to you soon.";
     } catch (err) {
-      status.textContent = "That didn't work. Please email me at maudpreseun@gmail.com instead.";
+      status.textContent = "That didn't work. Please email me at hello@maudpreseun.com instead.";
     } finally {
       button.disabled = false;
     }
