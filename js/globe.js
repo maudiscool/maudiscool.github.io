@@ -32,6 +32,10 @@
     p.title = p.places.length > 3 ? `${p.places.slice(0, 3).join(", ")} and more` : p.places.join(", ");
     p.photos = p.items.filter((i) => i.type === "photo").length;
     p.films = p.items.length - p.photos;
+    // The picture shown when you hover the pin: a highlight if there is one, otherwise the first photo.
+    const hl = window.HIGHLIGHTS || [];
+    const pick = p.items.find((w) => hl.includes(w.id)) || p.items.find((w) => w.type === "photo") || p.items[0];
+    p.cover = pick.type === "video" ? pick.poster : pick.thumb;
   });
   const counts = (p) => [p.photos && `${p.photos} photo${p.photos > 1 ? "s" : ""}`, p.films && `${p.films} film${p.films > 1 ? "s" : ""}`]
     .filter(Boolean).join(" · ");
@@ -53,7 +57,7 @@
       .pointAltitude(0.03)
       .pointRadius((p) => 0.9 + Math.sqrt(p.items.length) * 0.22)
       .pointsMerge(false)
-      .pointLabel((p) => `<div class="globe-tip"><strong>${esc(p.title)}</strong><span>${esc(p.gallery)} · ${esc(counts(p))}</span></div>`)
+      .pointLabel((p) => `<div class="globe-tip"><img src="${esc(p.cover)}" alt=""><div class="tip-text"><strong>${esc(p.title)}</strong><span>${esc(p.gallery)} · ${esc(counts(p))}</span></div></div>`)
       .onPointClick((p) => select(p))
       .ringsData(reduceMotion ? [] : pins)
       .ringLat("lat").ringLng("lon")
@@ -73,6 +77,7 @@
     addEventListener("resize", fit);
     fit();
     globe.pointOfView({ lat: 5, lng: 105, altitude: 2.3 });
+    addEventListener("load", () => pins.forEach((p) => { new Image().src = p.cover; }));
     window.siteGlobe = globe; // handy for checking the globe from the browser console
   } catch (err) {
     holder.classList.add("globe-off");
