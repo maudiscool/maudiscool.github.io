@@ -428,3 +428,15 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
 .form-status { margin: 0; text-align: center; min-height: 1.5em; color: var(--muted); }
 .form-status.ok { color: var(--gold); }
 @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }
+
+/* Instagram */
+.insta, .footer-insta svg { color: var(--fg); }
+.insta {
+  display: inline-flex; align-items: center; gap: .6rem; margin-top: 1.5rem;
+  text-decoration: none; font-size: .95rem; letter-spacing: .05em; transition: color .2s;
+}
+.insta svg, .footer-insta svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.insta svg .dot, .footer-insta svg .dot { fill: currentColor; stroke: none; }
+.insta:hover, .footer-insta:hover svg { color: var(--gold); }
+.footer-insta { display: inline-flex; align-items: center; }
+.footer-insta svg { width: 20px; height: 20px; transition: color .2s; }
