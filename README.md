@@ -17,8 +17,8 @@ tools/            scripts that make media/ from the original drone files
 ## Publishing on GitHub Pages
 
 1. In VS Code, open this `portfolio-site` folder, open **Source Control** (Ctrl+Shift+G), and click **Publish to GitHub**. Choose a **public** repository.
-   - Name the repository `maudiscool.github.io` and the site will be at **https://maudiscool.github.io**.
-   - Any other name, such as `portfolio`, gives **https://maudiscool.github.io/portfolio/**.
+   - Name the repository `<your-username>.github.io` and the site will be at **https://<your-username>.github.io**.
+   - Any other name, such as `portfolio`, gives **https://<your-username>.github.io/portfolio/**.
 2. On GitHub, open the repository and go to **Settings → Pages**. Under *Build and deployment*, choose **Deploy from a branch**, branch **main**, folder **/ (root)**, then **Save**.
 3. After a minute or two, the site address appears at the top of that page.
 

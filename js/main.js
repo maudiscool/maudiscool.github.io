@@ -249,6 +249,8 @@
   if (!form || !window.fetch) return;
   const status = document.getElementById("form-status");
   const button = form.querySelector(".form-send");
+  // Where to come back to after sending without JavaScript: this page, whatever the web address is.
+  form._next.value = location.origin + location.pathname + "#contact";
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     if (form._honey.value) return;
