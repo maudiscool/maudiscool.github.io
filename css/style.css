@@ -325,7 +325,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
   position: relative; height: 100svh; min-height: 620px; overflow: hidden;
   background: radial-gradient(ellipse at 45% 55%, #14202a 0%, var(--bg) 65%);
 }
-.globe { position: absolute; inset: 0; cursor: grab; }
+.globe { position: absolute; inset: 0; z-index: 1; cursor: grab; }
 .globe:active { cursor: grabbing; }
 .globe.globe-off { display: none; }
 .globe-intro {
@@ -442,3 +442,19 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
 .insta:hover, .footer-insta:hover svg { color: var(--gold); }
 .footer-insta { display: inline-flex; align-items: center; }
 .footer-insta svg { width: 20px; height: 20px; transition: color .2s; }
+
+/* Map pins on the globe */
+.map-pin { width: 0; height: 0; position: relative; pointer-events: none; }
+.map-pin button {
+  position: absolute; left: 0; bottom: 0; transform: translateX(-50%);
+  width: var(--s); height: calc(var(--s) * 4 / 3); padding: 0; border: 0; background: none;
+  cursor: pointer; pointer-events: auto; transform-origin: 50% 100%;
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .55)); transition: transform .15s, opacity .25s;
+}
+.map-pin button:hover, .map-pin button:focus-visible { transform: translateX(-50%) scale(1.2); }
+.map-pin svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.map-pin path { fill: #e63b2e; stroke: #7a1610; stroke-width: 1; }
+.map-pin circle { fill: #fff; }
+.map-pin.behind button { opacity: 0; pointer-events: none; }
+.pin-tip { position: fixed; z-index: 60; pointer-events: none; }
+.pin-tip[hidden] { display: none; }

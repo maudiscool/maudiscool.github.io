@@ -41,6 +41,39 @@
     .filter(Boolean).join(" · ");
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
+  /* ---------- Map pins with a photo preview on hover ---------- */
+  const tip = document.createElement("div");
+  tip.className = "globe-tip pin-tip";
+  tip.hidden = true;
+  document.body.appendChild(tip);
+
+  function showTip(p, el) {
+    tip.innerHTML = `<img src="${esc(p.cover)}" alt=""><div class="tip-text"><strong>${esc(p.title)}</strong><span>${esc(p.gallery)} · ${esc(counts(p))}</span></div>`;
+    tip.hidden = false;
+    const r = el.getBoundingClientRect();
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    let x = r.left + r.width / 2 - w / 2;
+    let y = r.top - h - 12;
+    if (y < 70) y = r.bottom + 12;
+    x = Math.max(8, Math.min(x, innerWidth - w - 8));
+    tip.style.left = x + "px";
+    tip.style.top = y + "px";
+  }
+  const hideTip = () => { tip.hidden = true; };
+
+  function makePin(p) {
+    const el = document.createElement("div");
+    el.className = "map-pin";
+    const size = Math.round(18 + Math.sqrt(p.items.length) * 2.5);
+    el.innerHTML = `<button type="button" style="--s:${size}px" aria-label="${esc(p.title)}: ${esc(counts(p))}">
+      <svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 .8C5.8.8.8 5.8.8 12c0 8.4 11.2 19.2 11.2 19.2S23.2 20.4 23.2 12C23.2 5.8 18.2.8 12 .8z"/><circle cx="12" cy="12" r="4.3"/></svg></button>`;
+    const b = el.firstElementChild;
+    b.addEventListener("mouseenter", () => showTip(p, b));
+    b.addEventListener("mouseleave", hideTip);
+    b.addEventListener("click", () => { hideTip(); select(p); });
+    return el;
+  }
+
   /* ---------- The globe ---------- */
   let globe = null;
   try {
@@ -51,14 +84,11 @@
       .backgroundColor("rgba(0,0,0,0)")
       .atmosphereColor("#9cc3ff")
       .atmosphereAltitude(0.18)
-      .pointsData(pins)
-      .pointLat("lat").pointLng("lon")
-      .pointColor(() => "#e63b2e")
-      .pointAltitude(0.03)
-      .pointRadius((p) => 0.9 + Math.sqrt(p.items.length) * 0.22)
-      .pointsMerge(false)
-      .pointLabel((p) => `<div class="globe-tip"><img src="${esc(p.cover)}" alt=""><div class="tip-text"><strong>${esc(p.title)}</strong><span>${esc(p.gallery)} · ${esc(counts(p))}</span></div></div>`)
-      .onPointClick((p) => select(p))
+      .htmlElementsData(pins)
+      .htmlLat("lat").htmlLng("lon")
+      .htmlAltitude(0.005)
+      .htmlElement((p) => makePin(p))
+      .htmlElementVisibilityModifier((el, visible) => el.classList.toggle("behind", !visible))
       .ringsData(reduceMotion ? [] : pins)
       .ringLat("lat").ringLng("lon")
       .ringColor(() => (t) => `rgba(230, 59, 46, ${1 - t})`)
