@@ -37,7 +37,6 @@ video|DJI_0462.MP4|Western Australia|Turquoise Surf|Esperance, WA|2024||Waves ro
 photo|DJI_0200.JPG|Western Australia|Outback Track|Pilbara, WA|2024||A white vehicle on a dirt road through red outback hills
 photo|DJI_0387.JPG|Western Australia|Twilight Beach|Esperance, WA|2024||A granite boulder island in turquoise water off a white beach
 photo|dji_fly_20261102_141020_0845_1793607685364_photo.jpg|Western Australia|Salt Lake|Lake Ballard, WA|2026||White salt crust and red dunes patterning a dry lake bed
-video|dji_fly_20261029_153728_0776_1793264832189_video.mov|Western Australia|Shoreline|Esperance region, WA|2026||Looking straight down where turquoise surf meets white sand
 photo|DJI_0229.JPG|Western Australia|Mount Augustus|Mount Augustus, WA|2024||The long red ridge of Mount Augustus rising from a red plain at dusk
 photo|DJI_0055.JPG|Western Australia|Red Cliffs|Broome, WA|2024||Red cliffs and mangroves scattered through turquoise water
 video|DJI_0194.mov|Western Australia|Red Country|Pilbara, WA|2024||Gliding over red, white and orange outback hills

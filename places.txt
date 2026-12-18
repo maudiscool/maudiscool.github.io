@@ -12,7 +12,6 @@ At-Bashy, Kyrgyzstan | 41.3 | 76.4
 Eastern Kyrgyzstan | 42.1 | 79.2
 Lucky Bay, Cape Le Grand, WA | -34.0 | 122.2
 Esperance, WA | -33.9 | 121.8
-Esperance region, WA | -33.9 | 122.0
 Cape Le Grand, WA | -33.9 | 122.1
 Pilbara, WA | -21.5 | 120.1
 Lake Ballard, WA | -29.5 | 120.6

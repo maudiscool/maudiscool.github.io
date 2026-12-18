@@ -476,22 +476,6 @@ window.WORKS = [
   "lon": 120.6
  },
  {
-  "type": "video",
-  "id": "shoreline",
-  "gallery": "Western Australia",
-  "title": "Shoreline",
-  "place": "Esperance region, WA",
-  "year": "2026",
-  "alt": "Looking straight down where turquoise surf meets white sand",
-  "w": 1920,
-  "h": 1080,
-  "src": "media/films/shoreline-4k.mp4",
-  "preview": "media/films/shoreline-720.mp4",
-  "poster": "media/films/shoreline.jpg",
-  "lat": -33.9,
-  "lon": 122.0
- },
- {
   "type": "photo",
   "id": "mount-augustus",
   "gallery": "Western Australia",
@@ -1660,4 +1644,4 @@ window.WORKS = [
   "lon": 103.3
  }
 ];
-window.HIGHLIGHTS = ["wild-horses", "lucky-bay", "crater-ridge", "alpenglow", "salt-lake", "into-the-mist", "falling-water", "glacier-lake", "shoreline", "lake-pukaki"];
+window.HIGHLIGHTS = ["wild-horses", "lucky-bay", "crater-ridge", "alpenglow", "salt-lake", "pink-lake", "into-the-mist", "falling-water", "glacier-lake", "rolling-surf", "lake-pukaki"];
