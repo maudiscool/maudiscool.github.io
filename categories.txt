@@ -1,0 +1,126 @@
+# The groups on the Portfolio page, in this order.
+# A line in [square brackets] starts a group; the lines under it are the
+# photos and films in that group (their id: the title in lowercase with dashes,
+# e.g. "Lucky Bay" -> lucky-bay). All ids are listed in js/works.js.
+# Every photo and film should be in exactly one group.
+# After editing, run:  python3 tools/build.py
+
+[Mountains & canyons]
+konorchek-canyons
+yurt-camp
+alpenglow
+open-road
+evening-descent
+red-canyon
+canyon-river
+badlands
+ridgeline
+highland-valley
+camp-at-sunset
+into-the-steppe
+mountain-tracks
+green-ridges
+valley-road
+canyon-road
+valley-floor
+river-valley
+concrete-ruins
+mount-augustus
+charles-knife-canyon
+cape-range-gorges
+canyon-country-vertical
+crater-ridge
+ridge-road
+above-the-clouds
+the-caldera
+cloud-line
+crater-rim-vertical
+karst-peaks
+mountain-road
+karst-valley-vertical
+
+[Sea & coast]
+lucky-bay
+turquoise-surf
+twilight-beach
+red-cliffs
+ningaloo-coast
+cape-le-grand
+lucky-bay-vertical
+twilight-rocks
+esperance-shoreline
+rolling-surf
+twilight-rocks-close
+beach-and-reef
+bunda-cliffs
+along-the-bight
+cliff-edge
+nullarbor-cliffs-vertical
+atlantic-waves
+black-sand
+edge-of-the-atlantic
+turquoise-surf-2
+the-maheno-wreck
+river-mouth
+seventy-five-mile-beach
+surf-line
+beach-colours
+rarotonga
+the-jetty
+
+[Lakes, rivers & waterfalls]
+glacier-lake
+hidden-lake
+lake-below-the-ice
+glacier-lake-vertical
+riverside-evening
+river-bend
+river-bend-vertical
+lake-pukaki
+lake-tekapo
+waterfall-wall
+falling-water
+cliffs-of-flores
+
+[Salt lakes & outback]
+salt-lake
+pink-lake
+three-lakes
+snake-hill
+yellow-lake
+salt-patterns
+pink-lake-road
+salt-flat-vertical
+lime-lake
+salt-crust
+pink-and-red-vertical
+over-the-salt
+pink-lake-causeway
+olive-lake
+salt-pan-vertical
+outback-track
+red-country
+pilbara-hills
+across-the-pilbara
+wudinna-sunset
+
+[Forests & green fields]
+into-the-mist
+tea-plantation
+forest-path
+tea-hills
+terceira-highlands
+red-road
+tea-and-forest
+misty-canopy
+terceira-vertical
+green-terraces
+rice-fields
+terraced-valley
+
+[Wildlife]
+wild-horses
+nomad-camp
+shark-nursery
+sharks-in-the-shallows
+kangaroos

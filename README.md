@@ -46,6 +46,12 @@ To change the highlights on the home page, edit `highlights.txt` (one id per lin
 
 To change the text, the email address or the about section, edit `index.html`. To change the hero film, set `HERO_SOURCE` in `tools/build.py`, delete `media/hero*`, and rebuild.
 
+## Portfolio groups
+
+The Portfolio page shows the work in groups (Mountains & canyons, Sea & coast, ...).
+Which photo or film is in which group, and in what order, is set in `categories.txt`.
+New work that isn't in any group yet shows up under "More" until you add it there.
+
 ## Globe page
 
 `globe.html` shows a globe with a pin for each place. The places come from

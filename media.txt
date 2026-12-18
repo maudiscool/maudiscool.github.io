@@ -116,8 +116,8 @@ photo|DJI_0615.JPG|Vietnam|Karst Valley, Vertical|Cao Bằng, Vietnam|2025||A ve
 photo|DJI_0870.JPG|East Coast Australia|The Maheno Wreck|K'gari, QLD|2025||A rusted shipwreck on a wide beach with surf rolling in
 photo|DJI_0013.JPG|East Coast Australia|River Mouth|Noosa, QLD|2025||Sandbanks and turquoise channels where a river meets the sea
 video|DJI_0948.MP4|East Coast Australia|Seventy-Five Mile Beach|K'gari, QLD|2025||Gentle waves running up a long sandy beach
-photo|DJI_0814 (1).JPG|East Coast Australia|Kangaroos|Coffs Coast, NSW|2025||A group of kangaroos resting on a grassy headland, seen from above
-photo|DJI_0826.JPG|East Coast Australia|Surf Line|Coffs Coast, NSW|2025||Waves breaking onto a golden beach from directly above
+photo|DJI_0826.JPG|East Coast Australia|Kangaroos|Coffs Coast, NSW|2025||A group of kangaroos resting on a grassy headland, seen from above
+photo|DJI_0814 (1).JPG|East Coast Australia|Surf Line|Coffs Coast, NSW|2025||Waves breaking onto a golden beach from directly above
 photo|DJI_0923.JPG|East Coast Australia|Beach Colours|K'gari, QLD|2025||Red-tinted sand and parked cars on a broad surf beach
 
 # ---------- New Zealand ----------

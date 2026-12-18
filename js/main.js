@@ -10,7 +10,7 @@
   const saveData = !!(navigator.connection && navigator.connection.saveData);
   const bigScreen = () => Math.max(screen.width, screen.height) * (devicePixelRatio || 1) >= 1900;
 
-  const state = { type: "all", place: "all", shown: [] };
+  const state = { type: "all", cat: "all", shown: [] };
 
   /* ---------- Header, hero, facts ---------- */
   const header = $(".site-header");
@@ -57,8 +57,9 @@
   setText("#year", new Date().getFullYear());
 
   /* ---------- Filters (portfolio page only) ---------- */
-  const places = [...new Set(works.map((w) => w.gallery))];
-  const placeFilter = $("#place-filter");
+  // Groups come from categories.txt (window.CATEGORIES); without it, everything is one group.
+  const categories = window.CATEGORIES || [{ name: "All work", ids: works.map((w) => w.id) }];
+  const catFilter = $("#category-filter");
   const typeFilter = $("#type-filter");
   const press = (group, attr, value) =>
     group && group.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset[attr] === value)));
@@ -67,23 +68,23 @@
     press(typeFilter, "type", type);
     render();
   };
-  if (placeFilter && typeFilter) {
+  if (catFilter && typeFilter) {
     const chip = (label, value, count) => {
       const b = document.createElement("button");
       b.type = "button";
-      b.dataset.place = value;
-      b.setAttribute("aria-pressed", String(value === state.place));
+      b.dataset.cat = value;
+      b.setAttribute("aria-pressed", String(value === state.cat));
       b.innerHTML = `${label}<span class="n">${count}</span>`;
       return b;
     };
-    placeFilter.append(chip("Everywhere", "all", works.length));
-    places.forEach((p) => placeFilter.append(chip(p, p, works.filter((w) => w.gallery === p).length)));
+    catFilter.append(chip("All", "all", works.length));
+    categories.forEach((c) => catFilter.append(chip(c.name, c.name, c.ids.length)));
 
-    placeFilter.addEventListener("click", (e) => {
+    catFilter.addEventListener("click", (e) => {
       const b = e.target.closest("button");
       if (!b) return;
-      state.place = b.dataset.place;
-      press(placeFilter, "place", state.place);
+      state.cat = b.dataset.cat;
+      press(catFilter, "cat", state.cat);
       render();
     });
 
@@ -159,11 +160,31 @@
       const byId = new Map(works.map((w) => [w.id, w]));
       state.shown = (window.HIGHLIGHTS || []).map((id) => byId.get(id)).filter(Boolean);
       if (!state.shown.length) state.shown = works.slice(0, 12); // never show an empty section
-    } else {
-      state.shown = works.filter((w) =>
-        (state.type === "all" || w.type === state.type) && (state.place === "all" || w.gallery === state.place));
+      grid.replaceChildren(...state.shown.map(tile));
+      return;
     }
-    grid.replaceChildren(...state.shown.map(tile));
+    // Portfolio page: one section per group, tidy equal-sized tiles
+    const byId = new Map(works.map((w) => [w.id, w]));
+    const groups = categories
+      .filter((c) => state.cat === "all" || c.name === state.cat)
+      .map((c) => ({ name: c.name, items: c.ids.map((id) => byId.get(id))
+        .filter((w) => w && (state.type === "all" || w.type === state.type)) }))
+      .filter((g) => g.items.length);
+    state.shown = groups.flatMap((g) => g.items);
+    let n = 0;
+    grid.replaceChildren(...groups.map((g) => {
+      const section = document.createElement("section");
+      section.className = "group";
+      const h = document.createElement("h3");
+      h.innerHTML = `<span></span><span class="n"></span>`;
+      h.firstChild.textContent = g.name;
+      h.lastChild.textContent = g.items.length;
+      const list = document.createElement("ul");
+      list.className = "grid tidy";
+      list.append(...g.items.map((w) => tile(w, n++)));
+      section.append(h, list);
+      return section;
+    }));
   }
 
   if (grid) {
