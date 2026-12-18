@@ -49,6 +49,37 @@ photo|dji_fly_20261102_141310_0860_1793607676881_photo.jpg|Western Australia|Sna
 photo|dji_fly_20261102_141528_0866_1793607676243_photo.jpg|Western Australia|Salt Flat, Vertical|Lake Ballard, WA|2026||A vertical view across a vast pink-and-white salt flat
 video|dji_fly_20261030_111518_0797_1793330751913_video.mov|Western Australia|Lucky Bay, Vertical|Lucky Bay, Cape Le Grand, WA|2026||Vertical shot over white dunes and turquoise water at Lucky Bay
 photo|dji_fly_20261102_141056_0851_1793607683184_photo.jpg|Western Australia|Salt Patterns|Lake Ballard, WA|2026||Streaks of white salt over red earth on a dry lake
+photo|dji_fly_20261124_152530_0105_1795505690834_photo.jpg|Western Australia|Pink Lake|Hutt Lagoon, Port Gregory, WA|2026||Bubblegum-pink lake water meeting a dark red pond along a pale salt wall
+photo|dji_fly_20261123_111546_0044_1795403860872_photo.jpg|Western Australia|Shark Nursery|Coral Bay, WA|2026||A group of small sharks circling in pale, shallow water off a sandbar
+photo|dji_fly_20261123_081352_0029_1795393371713_photo.jpg|Western Australia|Charles Knife Canyon|Cape Range, Exmouth, WA|2026||A dirt road winding along the rim of deep red and green canyons
+photo|dji_fly_20261125_142616_0182_1795588403124_photo.jpg|Western Australia|Three Lakes|Kondinin, Wheatbelt, WA|2026||Three oval salt lakes, two bright yellow and one olive green, set in ploughed farmland
+photo|dji_fly_20261028_103738_0751_1793264856480_photo.JPG|Western Australia|Twilight Rocks|Esperance, WA|2026||Granite rocks off a curved white beach in clear turquoise water
+video|dji_fly_20261123_111834_0052_1795403846466_video.mov|Western Australia|Sharks in the Shallows|Coral Bay, WA|2026||Small sharks gliding through shallow, rippled water
+photo|dji_fly_20261124_120824_0061_1795494308164_photo.jpg|Western Australia|River Bend|Kalbarri National Park, WA|2026||The Murchison River looping through red sandstone country
+photo|dji_fly_20261125_135928_0163_1795588408090_photo.jpg|Western Australia|Yellow Lake|Kondinin, Wheatbelt, WA|2026||An oval lake of bright yellow water ringed by white salt and farmland
+photo|dji_fly_20261124_153010_0116_1795505684195_photo.jpg|Western Australia|Pink Lake Road|Hutt Lagoon, Port Gregory, WA|2026||A road running between a pink lake and pale green salt pools
+photo|dji_fly_20261028_041128_0711_1793264893300_photo.jpg|Western Australia|Esperance Shoreline|Esperance, WA|2026||Turquoise surf running along a white beach towards granite rocks
+photo|dji_fly_20261123_081424_0030_1795393371462_photo.jpg|Western Australia|Cape Range Gorges|Cape Range, Exmouth, WA|2026||Layered red gorges with a green creek bed running between them
+video|dji_fly_20261028_041200_0713_1793264890837_video.mov|Western Australia|Rolling Surf|Esperance, WA|2026||Waves washing onto a pale beach next to granite boulders
+photo|dji_fly_20261125_133754_0134_1795588420502_photo.jpg|Western Australia|Salt Crust|Kondinin, Wheatbelt, WA|2026||A grey salt lake crusted with white patterns beside a straight road
+photo|dji_fly_20261124_152512_0104_1795505691895_photo.jpg|Western Australia|Pink and Red, Vertical|Hutt Lagoon, Port Gregory, WA|2026||A vertical view of a pink lake and a deep red pond split by a salt wall
+photo|dji_fly_20261125_143132_0197_1795588399143_photo.jpg|Western Australia|Lime Lake|Kondinin, Wheatbelt, WA|2026||A lime-yellow salt lake with a white shoreline surrounded by brown fields
+photo|dji_fly_20261028_103920_0754_1793264855994_photo.JPG|Western Australia|Twilight Rocks, Close|Esperance, WA|2026||Rounded granite boulders sitting in bright blue water near a long beach
+photo|dji_fly_20261124_120948_0068_1795494306292_photo.jpg|Western Australia|River Bend, Vertical|Kalbarri National Park, WA|2026||A vertical view of the Murchison River curving through red scrubland
+video|dji_fly_20261125_134406_0156_1795588416062_video.mov|Western Australia|Over the Salt|Kondinin, Wheatbelt, WA|2026||Flying slowly over the white, veined surface of a dry salt lake
+photo|dji_fly_20261124_153200_0121_1795505678828_photo.jpg|Western Australia|Pink Lake Causeway|Hutt Lagoon, Port Gregory, WA|2026||A road on a narrow strip of land between a pink lake and salt pools
+photo|dji_fly_20261123_082138_0037_1795393362195_photo.jpg|Western Australia|Canyon Country, Vertical|Cape Range, Exmouth, WA|2026||A vertical view over eroded red canyon ridges under a cloudy sky
+photo|dji_fly_20261125_142428_0172_1795588406324_photo.jpg|Western Australia|Olive Lake|Kondinin, Wheatbelt, WA|2026||An olive-green salt lake with a white rim in striped farmland
+photo|dji_fly_20261028_041230_0714_1793264888080_photo.JPG|Western Australia|Beach and Reef|Esperance, WA|2026||Clear turquoise water over dark reef patches beside a white beach
+photo|dji_fly_20261125_134324_0153_1795588416570_photo.jpg|Western Australia|Salt Pan, Vertical|Kondinin, Wheatbelt, WA|2026||A vertical view of a white-rimmed salt pan beside a road and railway
+
+# ---------- South Australia ----------
+photo|dji_fly_20261127_112528_0235_1795742985381_photo.jpg|South Australia|Bunda Cliffs|Bunda Cliffs, Nullarbor, SA|2026||Sheer limestone cliffs dropping into a deep blue ocean along the Nullarbor
+video|dji_fly_20261127_112746_0243_1795742981418_video.mp4|South Australia|Along the Bight|Bunda Cliffs, Nullarbor, SA|2026||Looking down on waves breaking at the foot of tall coastal cliffs
+photo|dji_fly_20261127_195706_0264_1795773433565_photo.jpg|South Australia|Wudinna Sunset|Wudinna, SA|2026||A red and orange sunset over a small country town and its grain silos
+photo|dji_fly_20261127_112616_0236_1795742984951_photo.jpg|South Australia|Cliff Edge|Bunda Cliffs, Nullarbor, SA|2026||White surf against the base of layered cliffs below flat scrubland
+photo|dji_fly_20261127_112736_0241_1795742982486_photo.jpg|South Australia|Nullarbor Cliffs, Vertical|Bunda Cliffs, Nullarbor, SA|2026||A vertical view down a jagged cliff line with turquoise water below
+
 
 # ---------- Azores ----------
 photo|dji_fly_20230713_155242_166_1689263570223_photo_optimized.jpg|Azores|Into the Mist|Azores, Portugal|2023||A straight corridor through tall evergreen forest disappearing into mist

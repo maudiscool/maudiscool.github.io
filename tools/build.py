@@ -2,7 +2,7 @@
 """Builds the site's media from the original drone files.
 
 Reads media.txt, then for every line:
-  photo -> media/photos/<id>.jpg       full resolution, metadata (incl. GPS) removed
+  photo -> media/photos/<id>.jpg       full resolution (longest side max 6144 px), metadata (incl. GPS) removed
            media/photos/<id>-1600.jpg  lighter copy for the grid
   video -> media/films/<id>-4k.mp4     8-second 4K clip (H.264, plays everywhere)
            media/films/<id>-720.mp4    small preview loop for the grid
@@ -29,6 +29,7 @@ BIN = TOOLS / "bin"
 
 CLIP_SECONDS = 8.0
 PHOTO_QUALITY, THUMB_PX, THUMB_QUALITY = "0.9", "1600", "0.8"
+FULL_MAX_PX = "6144"  # full-size photos: longest side capped here (still well above 4K) to keep the site under 1 GB
 FILM_4K = ("3840", "20000000")       # long edge, bitrate
 FILM_PREVIEW = ("1280", "2500000")
 HERO = ("1920", "8000000")
@@ -122,13 +123,16 @@ def main():
     def needed(*files):
         return args.force or not all(f.exists() for f in files)
 
+    def require(src):
+        # The original is only needed when its web copies still have to be made.
+        if not src.exists():
+            sys.exit(f"Missing original: {src}")
+
     works, used = [], set()
     lines = [l for l in (SITE / "media.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
     for n, line in enumerate(lines, 1):
         kind, file, gallery, title, place, year, start, alt = [p.strip() for p in line.split("|")]
         src = source / file
-        if not src.exists():
-            sys.exit(f"Missing original: {src}")
         base = slug(title)
         ident, i = base, 2
         while ident in used:
@@ -141,7 +145,8 @@ def main():
         if kind == "photo":
             full, thumb = photos_dir / f"{ident}.jpg", photos_dir / f"{ident}-1600.jpg"
             if needed(full, thumb):
-                run(BIN / "photo", src, full, "0", PHOTO_QUALITY)
+                require(src)
+                run(BIN / "photo", src, full, FULL_MAX_PX, PHOTO_QUALITY)
                 run(BIN / "photo", src, thumb, THUMB_PX, THUMB_QUALITY)
             item["w"], item["h"] = size_of(full)
             item["src"], item["thumb"] = f"media/photos/{full.name}", f"media/photos/{thumb.name}"
@@ -149,6 +154,7 @@ def main():
             big, small, poster = (films_dir / f"{ident}-4k.mp4", films_dir / f"{ident}-720.mp4",
                                   films_dir / f"{ident}.jpg")
             if needed(big, small, poster):
+                require(src)
                 begin, length = window(src, start)
                 run(BIN / "clip", src, big, begin, length, *FILM_4K)
                 run(BIN / "clip", src, small, begin, length, *FILM_PREVIEW, poster)
