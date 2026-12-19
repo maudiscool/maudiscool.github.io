@@ -278,7 +278,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
 /* Phones: name on one line, filter rows scroll sideways */
 @media (max-width: 560px) {
   .brand { white-space: nowrap; font-size: .85rem; letter-spacing: .18em; }
-  .site-header nav { gap: .9rem; }
+  .site-header { flex-wrap: wrap; row-gap: .7rem; }
+  .site-header nav { gap: .9rem; width: 100%; justify-content: space-between; }
   .site-header nav a { font-size: .6rem; letter-spacing: .18em; }
   .chips {
     flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;

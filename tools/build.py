@@ -100,7 +100,7 @@ def window(src, start):
 def stamp_versions():
     """Give css/js links a ?v=<fingerprint> so browsers never mix old and new files."""
     import hashlib
-    assets = ["css/style.css", "js/main.js", "js/works.js", "js/globe.js"]
+    assets = ["css/style.css", "css/prints.css", "js/main.js", "js/works.js", "js/globe.js"]
     digest = hashlib.sha1(b"".join((SITE / a).read_bytes() for a in assets)).hexdigest()[:8]
     for page in SITE.glob("*.html"):
         html = page.read_text()

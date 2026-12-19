@@ -1,0 +1,64 @@
+/* Prints page */
+.prints { padding: 7.5rem var(--pad) 4rem; max-width: 1240px; margin: 0 auto; }
+.prints-head h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); margin: .4rem 0 1rem; }
+.prints-head.center, .order.center { text-align: center; }
+.lead { max-width: 46rem; color: var(--muted); font-size: 1.08rem; margin: 0 0 2.5rem; }
+.center .lead { margin-inline: auto; }
+.prints h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); margin-bottom: 1.4rem; }
+.prints section { margin-top: 4rem; }
+.prints .prints-head { margin-top: 0; }
+
+/* Room scene: everything is measured in real centimetres (--cm) so print sizes are true to scale */
+.room { position: relative; container-type: inline-size; overflow: hidden; border-radius: 6px; }
+.room.big { --wall-cm: 250; aspect-ratio: 16 / 9.6; }
+.room { --cm: calc(100cqw / var(--wall-cm)); }
+.wall { position: absolute; inset: 0 0 13% 0; background:
+  radial-gradient(ellipse at 50% 25%, #f1ece4 0%, #e4ddd2 60%, #d6cec1 100%); }
+.floor { position: absolute; inset: auto 0 0 0; height: 13%;
+  background: repeating-linear-gradient(90deg, #a5835f 0 calc(18 * var(--cm)), #9c7a57 calc(18 * var(--cm)) calc(36 * var(--cm)));
+  box-shadow: inset 0 6px 12px rgba(0,0,0,.25); }
+.wall::after { content: ""; position: absolute; inset: auto 0 0 0; height: calc(8 * var(--cm)); background: #ece6dc; border-top: 1px solid #d3cabb; }
+
+.frame { position: absolute; background: #1b1b1b; padding: calc(1.2 * var(--cm));
+  box-shadow: 0 calc(1.5 * var(--cm)) calc(3 * var(--cm)) rgba(40, 30, 20, .35), 0 1px 2px rgba(0,0,0,.4); }
+.frame .mat { background: #fbfaf7; padding: calc(2.2 * var(--cm)); width: 100%; height: 100%; box-shadow: inset 0 0 3px rgba(0,0,0,.25); }
+.frame img { width: 100%; height: 100%; object-fit: cover; }
+/* paper sizes (landscape) + frame */
+.frame.A5.land { width: calc(23.4 * var(--cm)); height: calc(17.2 * var(--cm)); }
+.frame.A4.land { width: calc(32.1 * var(--cm)); height: calc(23.4 * var(--cm)); }
+.frame.A3.land { width: calc(44.4 * var(--cm)); height: calc(32.1 * var(--cm)); }
+
+/* Example A: three frames above a sideboard */
+.room.big .hang { position: absolute; left: 50%; bottom: calc(86 * var(--cm)); translate: -50% 0;
+  display: flex; align-items: center; gap: calc(9 * var(--cm)); }
+.room.big .hang .frame { position: relative; }
+.sideboard { position: absolute; left: 50%; translate: -50% 0; bottom: 0; width: calc(150 * var(--cm)); height: calc(62 * var(--cm));
+  background: linear-gradient(#6b4e36, #5a412d); border-top: calc(2.5 * var(--cm)) solid #7a5a3f; border-radius: 2px;
+  box-shadow: 0 calc(2 * var(--cm)) calc(4 * var(--cm)) rgba(0,0,0,.3); }
+.sideboard::before { content: ""; position: absolute; inset: 12% 4% 18%; background: repeating-linear-gradient(90deg, transparent 0 calc(35 * var(--cm)), rgba(0,0,0,.25) calc(35 * var(--cm)) calc(35.4 * var(--cm))); }
+.sideboard::after { content: ""; position: absolute; left: 4%; right: 4%; bottom: calc(-6 * var(--cm)); height: calc(6 * var(--cm));
+  background: linear-gradient(90deg, #3d2b1e 0 calc(3 * var(--cm)), transparent calc(3 * var(--cm)) calc(100% - calc(3 * var(--cm))), #3d2b1e calc(100% - calc(3 * var(--cm)))); }
+.room.big .wall::after { z-index: 0; }
+.room.big .sideboard { bottom: calc(6 * var(--cm)); z-index: 1; }
+.vase { position: absolute; bottom: 100%; margin-bottom: calc(2.5 * var(--cm)); left: 12%; width: calc(14 * var(--cm)); height: calc(24 * var(--cm));
+  background: radial-gradient(circle at 35% 30%, #d9cfc0, #a99a85); border-radius: 45% 45% 35% 35% / 55% 55% 40% 40%; }
+.books { position: absolute; bottom: 100%; margin-bottom: calc(2.5 * var(--cm)); right: 14%; width: calc(26 * var(--cm)); height: calc(7 * var(--cm));
+  background: linear-gradient(#2f3d45 0 33%, #b8a48a 33% 66%, #7c3b25 66%); border-radius: 1px; }
+
+.price-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.price-card { border: 1px solid var(--line); border-radius: 6px; padding: 1.6rem 1.4rem; display: grid; grid-template-columns: 60px 1fr; column-gap: 1.2rem; align-items: center; }
+.price-card h3 { font-size: 2rem; grid-column: 2; }
+.price-card p { margin: .1rem 0 0; color: var(--muted); grid-column: 2; font-size: .92rem; }
+.price-card .price { color: var(--fg); font: 400 1.6rem/1.2 var(--display); margin-top: .5rem; }
+.size-icon { grid-row: 1 / span 3; border: 1.5px solid var(--accent-text); border-radius: 2px; }
+.size-icon.A5 { width: 30px; height: 21px; } .size-icon.A4 { width: 42px; height: 30px; } .size-icon.A3 { width: 59px; height: 42px; }
+.note { color: var(--muted); font-size: .85rem; margin-top: 1rem; }
+
+.steps { list-style: none; counter-reset: s; padding: 0; margin: 0 0 2rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.steps li { counter-increment: s; border-top: 1px solid var(--line); padding-top: 1rem; }
+.steps li::before { content: counter(s, decimal-leading-zero); color: var(--accent-text); font-size: .75rem; letter-spacing: .2em; }
+.steps strong { display: block; font: 400 1.5rem/1.2 var(--display); margin: .4rem 0; }
+.steps span { color: var(--muted); font-size: .95rem; }
+@media (max-width: 800px) {
+  .price-row, .steps { grid-template-columns: 1fr; }
+}

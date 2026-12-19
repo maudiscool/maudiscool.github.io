@@ -73,3 +73,7 @@ cd ~/"Documents/Drone beelden/portfolio-site"
 python3 -m http.server 8000
 ```
 Then open http://localhost:8000.
+
+## Prints page
+
+`prints.html` shows sizes and prices (A5, A4, A3) and asks people to order by email. Change prices directly in `prints.html`. The room picture is drawn in `css/prints.css`, with the frames at true scale.
