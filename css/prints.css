@@ -2,7 +2,7 @@
 .prints { padding: 7.5rem var(--pad) 4rem; max-width: 1240px; margin: 0 auto; }
 .prints-head h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); margin: .4rem 0 1rem; }
 .prints-head.center, .order.center { text-align: center; }
-.lead { max-width: 46rem; color: var(--muted); font-size: 1.08rem; margin: 0 0 2.5rem; }
+.lead { max-width: none; color: var(--muted); font-size: 1.08rem; margin: 0 0 2.5rem; }
 .center .lead { margin-inline: auto; }
 .prints h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); margin-bottom: 1.4rem; }
 .prints section { margin-top: 4rem; }
