@@ -3,8 +3,8 @@
   --card: #151c21;
   --fg: #f3efe6;
   --muted: #9aa6ae;
-  --accent: #bd176d;       /* raspberry: buttons, lines, outlines */
-  --accent-text: #e5298b;  /* same colour, a bit lighter so small text stays readable */
+  --accent: #870e4c;       /* plum: buttons, lines, outlines */
+  --accent-text: #bf598d;  /* lighter, softer plum so text stays readable on the dark background */
   --line: rgba(243, 239, 230, 0.12);
   --display: "Cormorant Garamond", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
@@ -80,7 +80,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-heig
   animation: rise 1.2s ease-out both;
 }
 .hero h1 { font-size: clamp(3.2rem, 10vw, 8.5rem); }
-.hero h1 em { color: var(--accent); }
+.hero h1 em { color: var(--accent-text); }
 .hero-actions { margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 1rem; }
 .hero-caption {
   position: absolute; right: var(--pad); bottom: 1.5rem; margin: 0;
