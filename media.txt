@@ -91,7 +91,6 @@ photo|DJI_0758.JPG|Azores|Ridge Road|Faial, Azores, Portugal|2024||A narrow road
 photo|DJI_0737.JPG|Azores|Above the Clouds|Faial, Azores, Portugal|2024||Clouds rolling over the green rim of a volcanic crater
 video|DJI_0720.mov|Azores|The Caldera|Faial, Azores, Portugal|2024||Flying along the rim of the Faial caldera with the ocean beyond
 photo|dji_fly_20230716_141444_203_1689516892546_photo_optimized.jpg|Azores|Edge of the Atlantic|Azores, Portugal|2023||Deep blue ocean meeting a green forested shore
-photo|dji_fly_20230713_155334_168_1689263623004_photo_optimized.jpg|Azores|Forest Path|Azores, Portugal|2023||A lone walker on a red path between tall misty conifers
 video|azoren tweede.mp4|Azores|Falling Water|Flores, Azores, Portugal|2024|0|Waterfalls streaming down a lush green cliff face
 photo|DJI_0814.JPG|Azores|Cliffs of Flores|Flores, Azores, Portugal|2024||Waterfalls threading down deep green cliffs and gorges
 photo|dji_fly_20230717_124904_229_1689598193412_photo_optimized.jpg|Azores|Tea Hills|Azores, Portugal|2023||Rolling tea fields bordered by woodland

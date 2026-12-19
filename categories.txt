@@ -107,7 +107,6 @@ wudinna-sunset
 [Forests & green fields]
 into-the-mist
 tea-plantation
-forest-path
 tea-hills
 terceira-highlands
 red-road

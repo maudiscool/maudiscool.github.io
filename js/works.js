@@ -1301,22 +1301,6 @@ window.WORKS = [
   "category": "Sea & coast"
  },
  {
-  "type": "photo",
-  "id": "forest-path",
-  "gallery": "Azores",
-  "title": "Forest Path",
-  "place": "Azores, Portugal",
-  "year": "2023",
-  "alt": "A lone walker on a red path between tall misty conifers",
-  "w": 4000,
-  "h": 2250,
-  "src": "media/photos/forest-path.jpg",
-  "thumb": "media/photos/forest-path-1600.jpg",
-  "lat": 37.8,
-  "lon": -25.5,
-  "category": "Forests & green fields"
- },
- {
   "type": "video",
   "id": "falling-water",
   "gallery": "Azores",
@@ -1753,4 +1737,4 @@ window.WORKS = [
  }
 ];
 window.HIGHLIGHTS = ["wild-horses", "lucky-bay", "crater-ridge", "alpenglow", "salt-lake", "pink-lake", "into-the-mist", "falling-water", "glacier-lake", "rolling-surf", "lake-pukaki"];
-window.CATEGORIES = [{"name": "Mountains & canyons", "ids": ["konorchek-canyons", "yurt-camp", "alpenglow", "open-road", "evening-descent", "red-canyon", "canyon-river", "badlands", "ridgeline", "highland-valley", "camp-at-sunset", "into-the-steppe", "mountain-tracks", "green-ridges", "valley-road", "canyon-road", "valley-floor", "river-valley", "concrete-ruins", "mount-augustus", "charles-knife-canyon", "cape-range-gorges", "canyon-country-vertical", "crater-ridge", "ridge-road", "above-the-clouds", "the-caldera", "cloud-line", "crater-rim-vertical", "karst-peaks", "mountain-road", "karst-valley-vertical"]}, {"name": "Sea & coast", "ids": ["lucky-bay", "turquoise-surf", "twilight-beach", "red-cliffs", "ningaloo-coast", "cape-le-grand", "lucky-bay-vertical", "twilight-rocks", "esperance-shoreline", "rolling-surf", "twilight-rocks-close", "beach-and-reef", "bunda-cliffs", "along-the-bight", "cliff-edge", "nullarbor-cliffs-vertical", "atlantic-waves", "black-sand", "edge-of-the-atlantic", "turquoise-surf-2", "the-maheno-wreck", "river-mouth", "seventy-five-mile-beach", "surf-line", "beach-colours", "rarotonga", "the-jetty"]}, {"name": "Lakes, rivers & waterfalls", "ids": ["glacier-lake", "hidden-lake", "lake-below-the-ice", "glacier-lake-vertical", "riverside-evening", "river-bend", "river-bend-vertical", "lake-pukaki", "lake-tekapo", "waterfall-wall", "falling-water", "cliffs-of-flores"]}, {"name": "Salt lakes & outback", "ids": ["salt-lake", "pink-lake", "three-lakes", "snake-hill", "yellow-lake", "salt-patterns", "pink-lake-road", "salt-flat-vertical", "lime-lake", "salt-crust", "pink-and-red-vertical", "over-the-salt", "pink-lake-causeway", "olive-lake", "salt-pan-vertical", "outback-track", "red-country", "pilbara-hills", "across-the-pilbara", "wudinna-sunset"]}, {"name": "Forests & green fields", "ids": ["into-the-mist", "tea-plantation", "forest-path", "tea-hills", "terceira-highlands", "red-road", "tea-and-forest", "misty-canopy", "terceira-vertical", "green-terraces", "rice-fields", "terraced-valley"]}, {"name": "Wildlife", "ids": ["wild-horses", "nomad-camp", "shark-nursery", "sharks-in-the-shallows", "kangaroos"]}];
+window.CATEGORIES = [{"name": "Mountains & canyons", "ids": ["konorchek-canyons", "yurt-camp", "alpenglow", "open-road", "evening-descent", "red-canyon", "canyon-river", "badlands", "ridgeline", "highland-valley", "camp-at-sunset", "into-the-steppe", "mountain-tracks", "green-ridges", "valley-road", "canyon-road", "valley-floor", "river-valley", "concrete-ruins", "mount-augustus", "charles-knife-canyon", "cape-range-gorges", "canyon-country-vertical", "crater-ridge", "ridge-road", "above-the-clouds", "the-caldera", "cloud-line", "crater-rim-vertical", "karst-peaks", "mountain-road", "karst-valley-vertical"]}, {"name": "Sea & coast", "ids": ["lucky-bay", "turquoise-surf", "twilight-beach", "red-cliffs", "ningaloo-coast", "cape-le-grand", "lucky-bay-vertical", "twilight-rocks", "esperance-shoreline", "rolling-surf", "twilight-rocks-close", "beach-and-reef", "bunda-cliffs", "along-the-bight", "cliff-edge", "nullarbor-cliffs-vertical", "atlantic-waves", "black-sand", "edge-of-the-atlantic", "turquoise-surf-2", "the-maheno-wreck", "river-mouth", "seventy-five-mile-beach", "surf-line", "beach-colours", "rarotonga", "the-jetty"]}, {"name": "Lakes, rivers & waterfalls", "ids": ["glacier-lake", "hidden-lake", "lake-below-the-ice", "glacier-lake-vertical", "riverside-evening", "river-bend", "river-bend-vertical", "lake-pukaki", "lake-tekapo", "waterfall-wall", "falling-water", "cliffs-of-flores"]}, {"name": "Salt lakes & outback", "ids": ["salt-lake", "pink-lake", "three-lakes", "snake-hill", "yellow-lake", "salt-patterns", "pink-lake-road", "salt-flat-vertical", "lime-lake", "salt-crust", "pink-and-red-vertical", "over-the-salt", "pink-lake-causeway", "olive-lake", "salt-pan-vertical", "outback-track", "red-country", "pilbara-hills", "across-the-pilbara", "wudinna-sunset"]}, {"name": "Forests & green fields", "ids": ["into-the-mist", "tea-plantation", "tea-hills", "terceira-highlands", "red-road", "tea-and-forest", "misty-canopy", "terceira-vertical", "green-terraces", "rice-fields", "terraced-valley"]}, {"name": "Wildlife", "ids": ["wild-horses", "nomad-camp", "shark-nursery", "sharks-in-the-shallows", "kangaroos"]}];
